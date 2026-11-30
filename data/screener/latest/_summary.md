@@ -1,18 +1,18 @@
-# Screener results — 2026-11-28 morning (IST)
+# Screener results — 2026-12-01 evening (IST)
 
 Universe scored: 117 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 35 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, HCLTECH.NS |
-| Quality compounders | 33 | HAL.NS, HEROMOTOCO.NS, M&M.NS, BAJFINANCE.NS, CHOLAFIN.NS |
-| GARP (growth at fair price) | 9 | HEROMOTOCO.NS, M&M.NS, ICICIBANK.NS, COP, V |
-| Deep value | 15 | AXISBANK.NS, COP, MU, COALINDIA.NS, NTPC.NS |
-| Cheap and profitable | 21 | COP, JSWSTEEL.NS, QCOM, ACN, XOM |
-| Momentum breakout | 13 | AXISBANK.NS, TRENT.NS, DIVISLAB.NS, HCLTECH.NS, KOTAKBANK.NS |
-| Strong technicals | 31 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, TRENT.NS |
-| Oversold quality | 3 | TECHM.NS, INTU, GS |
-| Relative strength leaders | 11 | DIVISLAB.NS, KOTAKBANK.NS, DLF.NS, DIS, HDFCBANK.NS |
-| Growth acceleration | 20 | AXISBANK.NS, HEROMOTOCO.NS, TRENT.NS, DIVISLAB.NS, M&M.NS |
-| Analyst upside | 32 | META, MSFT, PLTR, IRCTC.NS, ANET |
-| Large-cap safety | 56 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, HCLTECH.NS |
+| Quality momentum | 34 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, COP |
+| Quality compounders | 34 | HAL.NS, HEROMOTOCO.NS, M&M.NS, PIDILITIND.NS, BAJFINANCE.NS |
+| GARP (growth at fair price) | 12 | HEROMOTOCO.NS, COP, ICICIBANK.NS, M&M.NS, TECHM.NS |
+| Deep value | 14 | AXISBANK.NS, COP, MU, COALINDIA.NS, NTPC.NS |
+| Cheap and profitable | 23 | COP, TECHM.NS, JSWSTEEL.NS, ACN, XOM |
+| Momentum breakout | 13 | AXISBANK.NS, TRENT.NS, DIVISLAB.NS, ICICIBANK.NS, HCLTECH.NS |
+| Strong technicals | 32 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, TRENT.NS |
+| Oversold quality | 2 | INTU, CRM |
+| Relative strength leaders | 11 | DIVISLAB.NS, KOTAKBANK.NS, DIS, DLF.NS, TECHM.NS |
+| Growth acceleration | 20 | AXISBANK.NS, HEROMOTOCO.NS, TRENT.NS, COP, DIVISLAB.NS |
+| Analyst upside | 30 | META, AMZN, MSFT, MU, PLTR |
+| Large-cap safety | 56 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, COP |
