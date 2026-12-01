@@ -1,18 +1,18 @@
-# Screener results — 2026-12-01 evening (IST)
+# Screener results — 2026-12-02 morning (IST)
 
-Universe scored: 117 stocks. Not investment advice.
+Universe scored: 116 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 34 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, COP |
-| Quality compounders | 34 | HAL.NS, HEROMOTOCO.NS, M&M.NS, PIDILITIND.NS, BAJFINANCE.NS |
-| GARP (growth at fair price) | 12 | HEROMOTOCO.NS, COP, ICICIBANK.NS, M&M.NS, TECHM.NS |
-| Deep value | 14 | AXISBANK.NS, COP, MU, COALINDIA.NS, NTPC.NS |
-| Cheap and profitable | 23 | COP, TECHM.NS, JSWSTEEL.NS, ACN, XOM |
-| Momentum breakout | 13 | AXISBANK.NS, TRENT.NS, DIVISLAB.NS, ICICIBANK.NS, HCLTECH.NS |
-| Strong technicals | 32 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, TRENT.NS |
-| Oversold quality | 2 | INTU, CRM |
-| Relative strength leaders | 11 | DIVISLAB.NS, KOTAKBANK.NS, DIS, DLF.NS, TECHM.NS |
-| Growth acceleration | 20 | AXISBANK.NS, HEROMOTOCO.NS, TRENT.NS, COP, DIVISLAB.NS |
-| Analyst upside | 30 | META, AMZN, MSFT, MU, PLTR |
-| Large-cap safety | 56 | HAL.NS, AXISBANK.NS, HEROMOTOCO.NS, SBIN.NS, COP |
+| Quality momentum | 39 | COP, ICICIBANK.NS, HEROMOTOCO.NS, AXISBANK.NS, HAL.NS |
+| Quality compounders | 33 | HEROMOTOCO.NS, HAL.NS, TECHM.NS, M&M.NS, BAJFINANCE.NS |
+| GARP (growth at fair price) | 13 | COP, ICICIBANK.NS, HEROMOTOCO.NS, TECHM.NS, M&M.NS |
+| Deep value | 13 | AXISBANK.NS, NTPC.NS, MU, HINDALCO.NS, COALINDIA.NS |
+| Cheap and profitable | 22 | COP, JSWSTEEL.NS, INFY.NS, ACN, XOM |
+| Momentum breakout | 16 | ICICIBANK.NS, AXISBANK.NS, TRENT.NS, KOTAKBANK.NS, TECHM.NS |
+| Strong technicals | 33 | COP, ICICIBANK.NS, HEROMOTOCO.NS, AXISBANK.NS, HAL.NS |
+| Oversold quality | 2 | MSFT, INTU |
+| Relative strength leaders | 14 | ICICIBANK.NS, KOTAKBANK.NS, TECHM.NS, DIVISLAB.NS, DLF.NS |
+| Growth acceleration | 22 | COP, HEROMOTOCO.NS, AXISBANK.NS, TRENT.NS, KOTAKBANK.NS |
+| Analyst upside | 30 | ANET, META, PLTR, MSFT, AMZN |
+| Large-cap safety | 53 | COP, HEROMOTOCO.NS, HAL.NS, AXISBANK.NS, TECHM.NS |

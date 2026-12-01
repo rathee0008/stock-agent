@@ -1,13 +1,14 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5701.00,-1.52,1.89,45.00,47,40,54,19.13,26.93,22.50,63.67,none,7.06
-US,COP,ConocoPhillips,Energy,138.48,1.23,1.68,42.70,27,62,27,14.59,17.66,29.30,50.71,buy,10.27
-IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1593.40,-1.09,11.43,40.90,36,50,27,20.69,16.49,15.80,61.31,strong_buy,12.05
-IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3450.00,-1.08,1.52,40.40,49,36,31,20.27,20.07,25.60,64.30,strong_buy,16.02
-IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,906.95,-2.20,15.46,34.10,38,41,4,15.28,19.19,15.60,58.70,buy,-0.60
-US,META,"Meta Platforms, Inc.",Communication Services,633.47,0.72,9.49,27.70,16,46,4,20.90,32.26,26.10,51.40,strong_buy,33.00
-IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4108.50,-0.57,1.74,24.30,32,20,18,32.35,17.88,16.90,57.74,buy,10.43
-US,UNP,Union Pacific Corporation,Industrials,299.06,0.39,2.90,23.20,26,24,14,23.36,38.75,15.30,53.78,buy,10.33
-US,V,Visa Inc.,Financial Services,428.75,-0.19,15.05,22.90,31,22,4,34.80,63.51,13.20,61.17,strong_buy,5.91
-US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,258.74,1.82,1.50,22.70,24,28,4,20.92,27.42,12.10,51.50,strong_buy,26.13
-US,MA,Mastercard Incorporated,Financial Services,663.77,-0.48,14.23,22.50,37,16,4,34.73,231.37,14.00,61.08,strong_buy,8.88
-IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1880.00,-1.64,11.14,17.70,21,18,8,30.94,15.63,23.70,51.71,strong_buy,14.75
+US,COP,ConocoPhillips,Energy,140.35,1.35,2.29,50.20,44,62,31,14.79,17.66,29.30,53.84,buy,8.81
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1685.10,5.75,16.78,48.10,54,50,27,20.21,16.49,15.80,70.49,strong_buy,5.95
+IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5732.00,0.54,3.28,48.00,55,40,54,18.19,26.93,22.50,64.73,none,6.48
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,950.50,4.80,19.94,41.90,60,38,4,29.72,19.19,15.60,67.47,buy,-3.64
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3500.00,1.45,5.11,40.90,50,36,31,19.82,20.07,25.60,66.76,strong_buy,14.36
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1097.45,1.62,1.33,40.00,39,34,60,31.22,19.03,26.70,57.37,buy,6.71
+US,META,"Meta Platforms, Inc.",Communication Services,650.42,2.68,9.71,35.70,24,46,36,21.46,32.26,26.10,55.25,strong_buy,29.80
+US,UNP,Union Pacific Corporation,Industrials,303.45,1.47,4.73,26.80,33,24,18,23.67,38.75,15.30,57.75,buy,8.74
+US,MA,Mastercard Incorporated,Financial Services,664.24,0.07,12.94,26.60,45,16,9,34.75,231.37,14.00,61.26,strong_buy,9.08
+US,V,Visa Inc.,Financial Services,426.26,-0.58,12.65,25.40,39,22,0,34.59,63.51,13.20,58.95,strong_buy,6.53
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4200.00,2.23,4.30,24.90,33,20,18,31.83,17.88,16.90,64.26,buy,8.02
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,261.32,1.00,2.49,24.50,26,28,9,21.12,27.42,12.10,53.08,strong_buy,24.88
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1854.00,-1.38,8.17,17.00,19,18,8,31.17,15.63,23.70,47.15,strong_buy,16.36
