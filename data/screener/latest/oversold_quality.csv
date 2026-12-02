@@ -1,3 +1,4 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,MSFT,Microsoft Corporation,Technology,475.92,-2.32,-4.21,25.40,-9,54,31,24.84,34.22,18.80,34.33,strong_buy,33.67
-US,INTU,Intuit Inc.,Technology,273.38,1.05,-20.28,-0.70,-63,50,14,15.56,25.64,12.10,31.69,buy,30.30
+US,MSFT,Microsoft Corporation,Technology,475.46,-2.41,-4.30,20.70,-9,54,0,24.82,34.22,18.80,34.19,strong_buy,33.80
+US,CRM,"Salesforce, Inc.",Technology,194.49,0.48,-24.30,3.70,-35,32,22,17.79,19.38,10.80,37.67,buy,44.60
+US,INTU,Intuit Inc.,Technology,273.72,1.18,-20.18,-0.60,-63,50,14,15.58,25.64,12.10,31.92,buy,30.14
