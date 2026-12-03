@@ -1,0 +1,11 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,862.00,0.45,21.08,39.80,57,36,4,18.84,11.00,80.80,67.83,strong_buy,11.83
+IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3445.00,-0.14,20.67,37.20,41,34,0,96.91,27.06,21.90,73.10,none,-0.90
+IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,517.35,-0.39,21.73,35.60,45,30,27,23.97,11.83,20.70,68.62,buy,-2.83
+IN,DLF.NS,DLF LIMITED,Real Estate,801.05,0.77,18.65,34.30,43,8,90,43.56,10.31,-23.30,69.51,strong_buy,2.30
+US,DIS,Walt Disney Company (The),Communication Services,131.35,0.28,22.57,33.90,43,30,22,23.33,9.13,15.50,75.52,buy,-0.00
+US,LLY,Eli Lilly and Company,Healthcare,1410.55,2.44,21.64,30.70,40,28,14,45.78,86.02,38.60,58.55,buy,5.11
+US,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,236.47,-0.10,17.12,26.40,53,6,18,19.85,,9.30,68.31,buy,5.68
+US,COST,Costco Wholesale Corporation,Consumer Defensive,1090.29,1.23,17.82,26.20,51,10,9,51.99,28.40,11.10,60.13,none,-0.22
+US,PG,Procter & Gamble Company (The),Consumer Defensive,174.32,1.34,18.65,26.10,47,10,18,26.06,29.61,4.00,66.89,buy,1.69
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1921.90,0.94,16.66,25.30,43,18,0,32.07,15.63,23.70,58.35,strong_buy,12.25

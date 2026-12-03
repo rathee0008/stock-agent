@@ -1,0 +1,13 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,COP,ConocoPhillips,Energy,140.68,0.49,3.65,49.80,39,62,40,14.82,17.66,29.30,54.44,buy,8.55
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1091.10,0.58,3.53,40.90,39,34,68,31.37,19.03,26.70,55.89,buy,7.33
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1643.00,-0.42,14.26,40.10,37,50,18,20.18,16.49,15.80,62.69,strong_buy,8.67
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3391.00,-1.09,4.05,36.30,38,36,31,19.64,20.07,25.60,56.95,strong_buy,17.78
+US,UNP,Union Pacific Corporation,Industrials,303.54,0.29,4.98,34.10,51,24,18,23.68,38.75,15.30,57.88,buy,8.70
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,262.47,-0.00,1.38,33.30,45,28,18,21.22,27.42,12.10,53.75,strong_buy,24.33
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,896.00,-1.16,9.40,32.40,24,49,4,14.40,19.19,15.60,51.81,buy,-0.50
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1318.30,-0.32,0.37,29.70,23,36,0,11.34,31.93,20.70,52.71,buy,6.20
+US,META,"Meta Platforms, Inc.",Communication Services,646.30,-0.26,5.83,27.30,16,52,-18,22.05,32.26,26.10,54.27,strong_buy,30.63
+US,XOM,ExxonMobil Holdings Corporation,Energy,163.06,0.59,0.52,26.90,15,48,-4,16.78,15.53,32.60,45.53,buy,13.09
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1921.90,0.94,16.66,25.30,43,18,0,32.07,15.63,23.70,58.35,strong_buy,12.25
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4130.00,0.49,3.77,23.90,30,20,18,31.81,17.88,16.90,56.65,buy,9.89
