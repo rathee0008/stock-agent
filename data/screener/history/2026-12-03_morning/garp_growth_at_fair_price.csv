@@ -1,0 +1,11 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,COP,ConocoPhillips,Energy,140.00,1.10,2.04,51.50,44,62,40,14.82,17.66,29.30,53.29,buy,9.07
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1646.00,-2.32,15.69,47.50,56,50,18,20.26,16.49,15.80,63.56,strong_buy,8.47
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,924.45,-2.74,12.68,43.50,52,49,4,14.57,19.19,15.60,59.35,buy,-3.56
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1086.00,-1.04,0.56,38.80,33,34,68,31.19,19.03,26.70,54.97,buy,7.83
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3422.00,-2.23,2.64,33.70,32,36,31,19.86,20.07,25.60,59.83,strong_buy,16.72
+US,META,"Meta Platforms, Inc.",Communication Services,647.97,2.29,9.30,31.50,19,52,4,22.05,32.26,26.10,54.74,strong_buy,30.29
+US,UNP,Union Pacific Corporation,Industrials,302.67,1.21,4.47,26.70,33,24,18,23.40,38.75,15.30,57.10,buy,9.02
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4132.40,-1.61,2.14,24.10,31,20,18,32.18,17.88,16.90,57.23,buy,9.83
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,262.48,1.45,2.94,23.30,27,28,0,21.22,27.42,12.10,53.75,strong_buy,24.33
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1867.60,0.73,9.38,21.70,34,18,0,31.54,15.63,23.70,49.65,strong_buy,15.51
