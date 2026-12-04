@@ -1,18 +1,18 @@
-# Screener results — 2026-12-04 morning (IST)
+# Screener results — 2026-12-05 evening (IST)
 
 Universe scored: 116 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 37 | AXISBANK.NS, ICICIBANK.NS, HEROMOTOCO.NS, TCS.NS, EICHERMOT.NS |
-| Quality compounders | 33 | BEL.NS, HAL.NS, HEROMOTOCO.NS, EICHERMOT.NS, ANET |
-| GARP (growth at fair price) | 14 | ICICIBANK.NS, COP, BAJFINANCE.NS, M&M.NS, V |
-| Deep value | 16 | AXISBANK.NS, COP, SBIN.NS, MU, COALINDIA.NS |
-| Cheap and profitable | 23 | HEROMOTOCO.NS, TCS.NS, COP, JSWSTEEL.NS, INFY.NS |
-| Momentum breakout | 15 | AXISBANK.NS, ICICIBANK.NS, HAL.NS, TCS.NS, TRENT.NS |
-| Strong technicals | 27 | AXISBANK.NS, BEL.NS, ICICIBANK.NS, HAL.NS, TCS.NS |
-| Oversold quality | 5 | MSFT, BAJAJ-AUTO.NS, INTU, ADBE, CRM |
-| Relative strength leaders | 13 | ICICIBANK.NS, TRENT.NS, KOTAKBANK.NS, DIS, DLF.NS |
-| Growth acceleration | 24 | AXISBANK.NS, BEL.NS, TRENT.NS, EICHERMOT.NS, COP |
-| Analyst upside | 32 | ANET, PLTR, AMZN, META, RELIANCE.NS |
-| Large-cap safety | 54 | AXISBANK.NS, ICICIBANK.NS, HEROMOTOCO.NS, EICHERMOT.NS, COP |
+| Quality momentum | 36 | AXISBANK.NS, BAJFINANCE.NS, EICHERMOT.NS, ACN, HEROMOTOCO.NS |
+| Quality compounders | 35 | HAL.NS, BAJFINANCE.NS, BEL.NS, EICHERMOT.NS, HEROMOTOCO.NS |
+| GARP (growth at fair price) | 13 | BAJFINANCE.NS, ICICIBANK.NS, COP, M&M.NS, V |
+| Deep value | 18 | COP, SBIN.NS, NTPC.NS, COALINDIA.NS, MU |
+| Cheap and profitable | 24 | ACN, COP, TECHM.NS, TCS.NS, JSWSTEEL.NS |
+| Momentum breakout | 15 | AXISBANK.NS, HAL.NS, HDFCBANK.NS, ACN, ICICIBANK.NS |
+| Strong technicals | 29 | AXISBANK.NS, HAL.NS, BAJFINANCE.NS, HDFCBANK.NS, BEL.NS |
+| Oversold quality | 6 | MSFT, NVDA, INTU, CRM, ADBE |
+| Relative strength leaders | 15 | HDFCBANK.NS, ACN, KOTAKBANK.NS, DLF.NS, DIS |
+| Growth acceleration | 23 | AXISBANK.NS, BAJFINANCE.NS, HDFCBANK.NS, BEL.NS, EICHERMOT.NS |
+| Analyst upside | 31 | ANET, META, PLTR, MSFT, RELIANCE.NS |
+| Large-cap safety | 55 | AXISBANK.NS, BAJFINANCE.NS, EICHERMOT.NS, ACN, HEROMOTOCO.NS |

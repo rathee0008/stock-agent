@@ -1,0 +1,7 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,MSFT,Microsoft Corporation,Technology,450.60,-3.53,-8.78,25.30,7,54,-14,23.52,34.22,18.80,27.20,strong_buy,41.18
+US,NVDA,NVIDIA Corporation,Technology,139.44,-7.39,-38.23,6.30,-59,68,-4,14.98,117.36,103.20,34.78,buy,71.47
+US,INTU,Intuit Inc.,Technology,278.93,2.36,-12.54,2.90,-52,50,9,15.88,25.64,12.10,37.13,buy,27.71
+US,CRM,"Salesforce, Inc.",Technology,181.88,-0.55,-26.99,-3.70,-54,32,22,16.55,19.38,10.80,30.39,buy,40.37
+US,ADBE,Adobe Inc.,Technology,219.53,0.79,-14.67,-8.70,-65,34,14,12.26,61.90,12.90,37.63,hold,20.55
+US,ORCL,Oracle Corporation,Technology,98.04,-8.97,-39.68,-17.60,-71,30,-18,15.37,41.19,29.60,35.48,strong_buy,140.92

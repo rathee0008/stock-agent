@@ -1,14 +1,16 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1640.50,-0.15,15.00,42.30,43,50,18,20.58,16.49,15.80,62.21,strong_buy,8.84
-IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3410.70,-1.00,19.58,39.90,56,26,0,95.97,27.06,21.90,69.00,none,0.41
-IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,518.00,0.13,22.31,36.90,50,30,22,24.09,11.83,20.70,68.89,buy,-2.96
-US,DIS,Walt Disney Company (The),Communication Services,129.95,-1.07,23.40,35.30,48,30,18,23.08,9.13,15.50,71.00,buy,1.07
-IN,DLF.NS,DLF LIMITED,Real Estate,786.70,-1.79,16.80,34.00,42,8,90,42.77,10.31,-23.30,61.37,strong_buy,4.17
-IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,852.50,-1.10,21.65,32.70,38,36,9,18.56,11.00,80.80,63.92,none,13.07
-US,ACN,Accenture plc,Technology,249.70,6.06,33.73,30.80,40,28,14,18.41,26.02,6.20,57.34,buy,-4.22
-US,MA,Mastercard Incorporated,Financial Services,666.83,-0.80,15.13,30.50,57,16,4,34.89,231.37,14.00,60.51,strong_buy,9.08
-US,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,238.08,0.68,16.45,28.20,54,6,27,19.97,,9.30,69.65,buy,4.97
-US,COST,Costco Wholesale Corporation,Consumer Defensive,1095.26,0.46,19.60,27.90,52,10,18,52.89,28.40,11.10,61.59,none,0.02
-US,LLY,Eli Lilly and Company,Healthcare,1390.95,-1.39,21.02,27.60,34,28,9,45.79,86.02,38.60,54.37,buy,6.59
-US,IBM,International Business Machines,Technology,274.67,8.71,16.94,26.10,32,28,4,23.44,34.77,4.70,72.16,buy,-5.23
-US,PG,Procter & Gamble Company (The),Consumer Defensive,175.15,0.48,19.61,25.80,48,10,14,26.38,29.61,4.00,68.22,buy,1.21
+IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,862.00,0.45,21.08,40.50,57,36,9,18.84,11.00,80.80,67.83,none,11.83
+US,ACN,Accenture plc,Technology,258.12,3.37,44.18,38.60,58,28,18,17.95,26.02,6.20,61.16,buy,-7.03
+IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,517.35,-0.39,21.73,35.60,45,30,27,24.56,11.83,20.70,68.62,buy,-2.83
+IN,DLF.NS,DLF LIMITED,Real Estate,801.05,0.77,18.65,34.30,43,8,90,43.45,10.31,-23.30,69.51,strong_buy,2.30
+US,DIS,Walt Disney Company (The),Communication Services,129.68,-0.21,23.43,34.20,47,30,14,23.28,9.13,15.50,70.13,buy,1.28
+US,AMGN,Amgen Inc.,Healthcare,484.11,1.38,23.13,34.10,55,24,9,28.06,78.35,8.50,62.94,hold,-8.33
+IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3445.00,-0.14,20.67,33.00,41,26,0,94.35,27.06,21.90,73.10,buy,-0.59
+US,V,Visa Inc.,Financial Services,431.02,0.16,16.92,32.80,56,22,4,34.99,63.51,13.20,60.51,strong_buy,5.85
+US,LLY,Eli Lilly and Company,Healthcare,1416.13,1.81,26.00,32.60,47,28,9,45.98,86.02,38.60,58.47,buy,4.70
+US,MA,Mastercard Incorporated,Financial Services,666.28,-0.08,16.71,32.20,56,16,18,34.99,231.37,14.00,60.17,strong_buy,9.17
+US,COST,Costco Wholesale Corporation,Consumer Defensive,1102.44,0.66,21.12,30.40,58,10,18,52.57,28.40,11.10,63.67,none,-0.62
+US,PG,Procter & Gamble Company (The),Consumer Defensive,175.97,0.47,20.88,27.50,47,10,27,26.50,29.61,4.00,69.52,buy,1.13
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1921.90,0.94,16.66,25.30,43,18,0,31.99,15.63,23.70,58.35,strong_buy,12.25
+US,IBM,International Business Machines,Technology,272.62,-0.75,17.46,25.00,24,28,18,21.40,34.77,4.70,70.08,buy,-4.51
+US,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,239.87,0.75,19.46,21.10,36,6,27,20.12,,9.30,71.11,buy,4.19

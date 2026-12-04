@@ -1,17 +1,19 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1411.40,0.28,12.56,45.90,46,58,9,14.72,13.88,21.10,63.14,strong_buy,13.40
-US,COP,ConocoPhillips,Energy,137.51,-2.25,2.42,38.90,14,62,36,14.49,17.66,29.30,48.46,buy,10.78
-IN,SBIN.NS,STATE BANK OF INDIA,Financial Services,1112.60,-0.30,8.98,38.40,39,46,14,11.36,14.67,7.80,56.95,strong_buy,10.73
-US,MU,"Micron Technology, Inc.",Technology,761.10,5.78,-25.13,22.60,-39,74,31,9.68,88.26,379.30,50.81,strong_buy,97.04
-IN,COALINDIA.NS,COAL INDIA LTD,Energy,388.95,-0.40,-6.92,17.80,-35,71,0,7.18,28.33,64.20,42.91,buy,17.08
-IN,NTPC.NS,NTPC LTD,Utilities,324.00,-0.70,-1.82,17.00,-2,32,22,10.57,14.46,21.20,52.39,strong_buy,29.01
-IN,HINDALCO.NS,HINDALCO  INDUSTRIES  LTD,Basic Materials,908.10,-0.67,-10.06,9.70,-44,50,31,10.73,13.03,38.80,46.30,buy,23.03
-US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,842.57,-0.52,-18.88,8.10,-30,30,45,12.11,17.71,23.30,45.03,buy,22.39
-US,T,AT&T Inc.,Communication Services,22.89,-0.69,-10.86,4.90,0,9,4,12.31,11.61,5.30,54.96,buy,20.33
-IN,ONGC.NS,OIL AND NATURAL GAS CORP.,Energy,220.97,-1.11,-6.96,3.40,-55,47,27,5.62,12.14,25.60,41.79,buy,29.91
-IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,237.89,-0.57,-12.12,0.30,-57,41,30,8.34,48.20,-34.20,41.94,buy,27.04
-US,JPM,JP Morgan Chase & Co.,Financial Services,320.91,-1.29,-10.52,-3.40,-43,28,9,13.64,18.01,10.20,42.08,buy,16.58
-IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,292.50,0.64,-8.48,-7.20,-42,17,14,7.92,16.17,42.10,41.42,buy,14.22
-US,WFC,Wells Fargo & Company,Financial Services,81.06,-0.98,-9.90,-10.30,-56,24,9,11.37,12.91,0.40,44.02,buy,19.22
-US,ADBE,Adobe Inc.,Technology,217.81,-2.24,-18.27,-11.20,-68,34,4,12.16,61.90,12.90,35.73,hold,21.50
-US,BAC,Bank of America Corporation,Financial Services,47.49,-2.08,-24.23,-17.80,-59,14,-4,11.33,10.73,3.40,34.92,buy,30.78
+US,COP,ConocoPhillips,Energy,137.50,-0.01,1.82,38.00,17,62,22,14.49,17.66,29.30,48.44,buy,11.52
+IN,SBIN.NS,STATE BANK OF INDIA,Financial Services,1116.00,-1.54,7.88,35.10,33,46,9,11.50,14.67,7.80,57.88,strong_buy,10.40
+IN,NTPC.NS,NTPC LTD,Utilities,326.30,0.40,-0.37,17.20,-2,32,22,10.51,14.46,21.20,54.74,strong_buy,28.10
+IN,COALINDIA.NS,COAL INDIA LTD,Energy,390.50,-0.41,-2.76,16.90,-35,71,-6,7.19,28.33,64.20,44.32,buy,16.61
+US,MU,"Micron Technology, Inc.",Technology,739.30,-2.86,-26.09,16.40,-37,74,-14,9.95,88.26,379.30,48.87,strong_buy,102.85
+IN,HINDALCO.NS,HINDALCO  INDUSTRIES  LTD,Basic Materials,914.25,-0.78,-9.87,9.90,-43,50,31,10.52,13.03,38.80,48.01,buy,22.20
+US,T,AT&T Inc.,Communication Services,22.97,0.33,-10.29,6.90,6,9,4,12.28,11.61,5.30,55.96,buy,19.94
+US,NVDA,NVIDIA Corporation,Technology,139.44,-7.39,-38.23,6.30,-59,68,-4,14.98,117.36,103.20,34.78,buy,71.47
+IN,ONGC.NS,OIL AND NATURAL GAS CORP.,Energy,223.44,1.10,-5.50,6.00,-48,47,27,5.65,12.14,25.60,45.90,buy,28.48
+US,GOOGL,Alphabet Inc.,Communication Services,286.18,-1.90,-15.42,5.50,-33,42,0,14.84,44.29,24.70,45.96,strong_buy,37.81
+US,QCOM,QUALCOMM Incorporated,Technology,166.26,-1.64,-4.50,0.90,-30,24,14,12.89,52.81,-8.40,47.53,hold,11.42
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,824.44,-2.15,-20.46,-0.60,-44,30,22,11.68,17.71,23.30,41.42,buy,24.04
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,239.25,0.15,-12.68,-0.80,-57,41,22,8.34,48.20,-34.20,43.12,buy,26.32
+IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,290.65,-0.10,-8.50,-5.20,-37,17,14,7.91,16.17,42.10,39.60,buy,14.95
+US,JPM,JP Morgan Chase & Co.,Financial Services,319.05,-0.58,-9.75,-5.40,-45,28,0,13.38,18.01,10.20,40.57,buy,16.95
+US,ADBE,Adobe Inc.,Technology,219.53,0.79,-14.67,-8.70,-65,34,14,12.26,61.90,12.90,37.63,hold,20.55
+US,WFC,Wells Fargo & Company,Financial Services,80.85,-0.26,-8.08,-10.80,-57,24,9,11.34,12.91,0.40,43.27,buy,19.53
+US,BAC,Bank of America Corporation,Financial Services,46.66,-1.75,-25.21,-26.50,-79,14,-9,11.38,10.73,3.40,31.36,buy,32.55
