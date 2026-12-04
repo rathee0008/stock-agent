@@ -1,0 +1,6 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,MSFT,Microsoft Corporation,Technology,467.11,-1.98,-6.52,21.60,-10,54,9,24.38,34.22,18.80,31.77,strong_buy,36.19
+IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10076.00,-0.92,-16.93,6.50,-41,46,15,21.75,35.56,57.40,36.64,buy,19.49
+US,INTU,Intuit Inc.,Technology,272.51,-1.45,-18.09,-1.30,-61,50,4,15.51,25.64,12.10,32.45,buy,30.71
+US,ADBE,Adobe Inc.,Technology,217.81,-2.24,-18.27,-11.20,-68,34,4,12.16,61.90,12.90,35.73,hold,21.50
+US,CRM,"Salesforce, Inc.",Technology,182.88,-4.93,-29.45,-12.10,-68,32,4,16.73,19.38,10.80,30.90,buy,43.30

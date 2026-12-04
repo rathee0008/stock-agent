@@ -1,0 +1,15 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1640.50,-0.15,15.00,42.30,43,50,18,20.58,16.49,15.80,62.21,strong_buy,8.84
+US,COP,ConocoPhillips,Energy,137.51,-2.25,2.42,38.90,14,62,36,14.49,17.66,29.30,48.46,buy,10.78
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1078.20,-1.18,2.11,37.30,32,34,60,30.99,19.03,26.70,52.87,buy,8.77
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3424.00,0.97,7.34,36.60,39,36,31,20.28,20.07,25.60,59.05,strong_buy,16.65
+US,V,Visa Inc.,Financial Services,430.33,-0.64,14.73,33.80,56,22,9,34.93,63.51,13.20,60.09,strong_buy,5.71
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,917.35,2.38,13.04,32.90,38,38,4,29.49,19.19,15.60,56.49,buy,-2.81
+US,MA,Mastercard Incorporated,Financial Services,666.83,-0.80,15.13,30.50,57,16,4,34.89,231.37,14.00,60.51,strong_buy,9.08
+US,UNP,Union Pacific Corporation,Industrials,301.96,-0.52,4.26,30.20,45,24,9,23.55,38.75,15.30,55.88,buy,9.27
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1308.60,-0.74,0.20,29.20,21,36,0,11.25,31.93,20.70,49.60,buy,6.98
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,258.78,-1.41,0.10,26.90,36,28,0,20.92,27.42,12.10,51.04,strong_buy,26.11
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1916.80,-0.27,14.59,25.80,41,18,8,31.69,15.63,23.70,57.29,strong_buy,12.55
+US,META,"Meta Platforms, Inc.",Communication Services,627.51,-2.91,1.74,24.50,11,46,-4,20.70,32.26,26.10,49.23,strong_buy,34.54
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4125.20,-0.12,3.62,24.20,31,20,18,31.62,17.88,16.90,56.14,buy,10.02
+US,XOM,ExxonMobil Holdings Corporation,Energy,161.37,-1.04,1.19,23.80,4,48,4,16.60,15.53,32.60,42.74,buy,14.28
