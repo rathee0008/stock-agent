@@ -1,0 +1,22 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1346.90,3.32,2.97,35.70,35,36,0,11.64,31.93,20.70,59.33,buy,3.94
+US,COP,ConocoPhillips,Energy,136.75,0.54,-0.21,34.90,16,62,4,14.41,17.66,29.30,47.31,buy,12.21
+IN,WIPRO.NS,WIPRO LTD,Technology,200.90,2.77,14.33,30.40,58,19,-9,15.90,15.94,9.10,62.71,hold,-13.22
+US,XOM,ExxonMobil Holdings Corporation,Energy,162.74,0.36,-1.51,29.80,12,48,22,16.76,15.53,32.60,45.86,buy,13.37
+IN,INFY.NS,INFOSYS LIMITED,Technology,1221.90,4.32,8.10,26.50,39,26,-4,16.36,29.95,1.40,63.56,buy,-2.30
+IN,COALINDIA.NS,COAL INDIA LTD,Energy,390.50,0.77,-7.03,19.60,-31,71,0,7.22,28.33,64.20,45.19,buy,16.61
+US,VZ,Verizon Communications Inc.,Communication Services,49.03,0.64,-1.88,18.10,37,7,0,12.51,15.79,1.50,67.55,buy,2.44
+US,MU,"Micron Technology, Inc.",Technology,665.15,-1.91,-31.95,15.10,-42,74,-9,8.95,88.26,379.30,42.89,strong_buy,119.75
+US,GOOGL,Alphabet Inc.,Communication Services,284.55,-1.11,-14.45,6.50,-33,42,4,14.86,44.29,24.70,45.24,strong_buy,38.00
+US,INTU,Intuit Inc.,Technology,283.00,3.37,-9.52,4.80,-49,50,14,16.11,25.64,12.10,41.11,buy,25.87
+US,NFLX,"Netflix, Inc.",Communication Services,59.46,0.81,-21.77,2.90,-42,38,18,17.18,53.46,11.80,42.66,buy,41.45
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,246.00,3.40,-9.06,2.70,-51,41,30,8.50,48.20,-34.20,50.62,none,22.85
+US,BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,151.32,1.77,-13.20,-1.30,-31,20,14,16.41,,-1.30,47.09,buy,41.74
+US,NVDA,NVIDIA Corporation,Technology,129.86,-0.77,-40.53,-2.60,-83,68,0,13.95,117.36,103.20,31.47,buy,82.19
+US,JPM,JP Morgan Chase & Co.,Financial Services,311.53,-1.03,-11.89,-4.90,-45,28,4,13.07,18.01,10.20,34.96,buy,19.70
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,806.23,0.59,-20.94,-6.30,-55,30,14,11.59,17.71,23.30,38.74,buy,25.75
+IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,293.60,0.41,-8.26,-7.60,-43,17,14,8.10,16.17,42.10,42.54,buy,13.79
+US,ADBE,Adobe Inc.,Technology,220.58,2.64,-11.35,-7.60,-61,34,9,12.32,61.90,12.90,40.61,hold,19.01
+US,QCOM,QUALCOMM Incorporated,Technology,156.70,0.49,-11.41,-8.00,-50,24,9,12.34,52.81,-8.40,41.86,hold,18.33
+US,CRM,"Salesforce, Inc.",Technology,183.38,1.76,-24.53,-8.80,-50,22,9,16.78,19.03,13.40,33.51,buy,37.09
+US,ORCL,Oracle Corporation,Technology,97.18,2.51,-36.46,-10.20,-64,36,-4,15.23,41.19,29.60,36.27,strong_buy,139.82

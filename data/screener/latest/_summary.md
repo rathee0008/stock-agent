@@ -1,18 +1,18 @@
-# Screener results — 2026-12-08 morning (IST)
+# Screener results — 2026-12-09 evening (IST)
 
-Universe scored: 117 stocks. Not investment advice.
+Universe scored: 116 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 36 | AXISBANK.NS, HEROMOTOCO.NS, HCLTECH.NS, ICICIBANK.NS, TCS.NS |
-| Quality compounders | 33 | HEROMOTOCO.NS, HAL.NS, EICHERMOT.NS, LLY, BAJFINANCE.NS |
-| GARP (growth at fair price) | 11 | HEROMOTOCO.NS, ICICIBANK.NS, BAJFINANCE.NS, JSWSTEEL.NS, M&M.NS |
-| Deep value | 18 | AXISBANK.NS, COP, HINDALCO.NS, COALINDIA.NS, MU |
-| Cheap and profitable | 21 | JSWSTEEL.NS, COP, INFY.NS, XOM, WIPRO.NS |
-| Momentum breakout | 21 | AXISBANK.NS, HCLTECH.NS, ICICIBANK.NS, HAL.NS, TCS.NS |
-| Strong technicals | 31 | AXISBANK.NS, HEROMOTOCO.NS, HCLTECH.NS, ICICIBANK.NS, HAL.NS |
-| Oversold quality | 8 | MSFT, NVDA, INTU, CRM, JPM |
-| Relative strength leaders | 21 | HCLTECH.NS, ICICIBANK.NS, DIVISLAB.NS, DLF.NS, LLY |
-| Growth acceleration | 22 | AXISBANK.NS, HEROMOTOCO.NS, EICHERMOT.NS, LLY, JSWSTEEL.NS |
-| Analyst upside | 32 | ANET, META, PLTR, BEL.NS, SHOP |
-| Large-cap safety | 53 | AXISBANK.NS, HEROMOTOCO.NS, HCLTECH.NS, ICICIBANK.NS, EICHERMOT.NS |
+| Quality momentum | 38 | AXISBANK.NS, TCS.NS, HCLTECH.NS, HEROMOTOCO.NS, ICICIBANK.NS |
+| Quality compounders | 33 | BEL.NS, HEROMOTOCO.NS, TECHM.NS, HAL.NS, META |
+| GARP (growth at fair price) | 12 | HEROMOTOCO.NS, ICICIBANK.NS, TECHM.NS, META, BAJFINANCE.NS |
+| Deep value | 18 | AXISBANK.NS, COP, HINDALCO.NS, COALINDIA.NS, NTPC.NS |
+| Cheap and profitable | 21 | JSWSTEEL.NS, COP, WIPRO.NS, XOM, INFY.NS |
+| Momentum breakout | 21 | AXISBANK.NS, TCS.NS, HCLTECH.NS, KOTAKBANK.NS, ICICIBANK.NS |
+| Strong technicals | 30 | AXISBANK.NS, BEL.NS, TCS.NS, HCLTECH.NS, KOTAKBANK.NS |
+| Oversold quality | 5 | POLYCAB.NS, NVDA, JPM, CRM, ORCL |
+| Relative strength leaders | 22 | KOTAKBANK.NS, ICICIBANK.NS, TECHM.NS, TRENT.NS, V |
+| Growth acceleration | 24 | AXISBANK.NS, BEL.NS, KOTAKBANK.NS, HEROMOTOCO.NS, PLTR |
+| Analyst upside | 30 | PLTR, META, ANET, RELIANCE.NS, MSFT |
+| Large-cap safety | 55 | AXISBANK.NS, HCLTECH.NS, HEROMOTOCO.NS, ICICIBANK.NS, TECHM.NS |

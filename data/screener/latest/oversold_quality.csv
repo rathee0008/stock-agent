@@ -1,9 +1,6 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,MSFT,Microsoft Corporation,Technology,458.57,1.90,-6.73,20.80,-10,54,4,23.93,34.22,18.80,32.46,strong_buy,38.73
-US,NVDA,NVIDIA Corporation,Technology,130.87,-5.72,-41.49,7.30,-65,68,18,14.06,117.36,103.20,31.81,buy,80.78
-US,INTU,Intuit Inc.,Technology,273.77,-1.04,-12.80,0.90,-59,50,14,15.58,25.64,12.10,34.37,buy,30.11
-US,CRM,"Salesforce, Inc.",Technology,180.21,-0.01,-26.19,-4.80,-38,22,4,16.49,19.03,13.40,29.57,buy,40.21
-US,JPM,JP Morgan Chase & Co.,Financial Services,314.78,-0.97,-11.26,-5.20,-44,28,0,13.20,18.01,10.20,37.31,buy,18.54
-US,ADBE,Adobe Inc.,Technology,214.91,-1.69,-15.68,-9.30,-65,34,9,12.00,61.90,12.90,34.24,hold,22.15
-US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,801.50,-2.20,-22.09,-9.60,-61,30,9,11.52,17.71,23.30,37.40,buy,27.59
-US,ORCL,Oracle Corporation,Technology,94.80,-2.79,-41.35,-10.90,-65,38,-14,14.86,41.19,29.60,33.68,strong_buy,149.14
+IN,POLYCAB.NS,POLYCAB INDIA LIMITED,Industrials,7309.00,-0.54,-17.01,-0.80,-59,36,45,36.44,26.77,52.80,37.25,buy,34.35
+US,NVDA,NVIDIA Corporation,Technology,129.86,-0.77,-40.53,-2.60,-83,68,0,13.95,117.36,103.20,31.47,buy,82.19
+US,JPM,JP Morgan Chase & Co.,Financial Services,311.53,-1.03,-11.89,-4.90,-45,28,4,13.07,18.01,10.20,34.96,buy,19.70
+US,CRM,"Salesforce, Inc.",Technology,183.38,1.76,-24.53,-8.80,-50,22,9,16.78,19.03,13.40,33.51,buy,37.09
+US,ORCL,Oracle Corporation,Technology,97.18,2.51,-36.46,-10.20,-64,36,-4,15.23,41.19,29.60,36.27,strong_buy,139.82
