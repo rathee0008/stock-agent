@@ -1,19 +1,19 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,COP,ConocoPhillips,Energy,136.01,-0.96,-0.38,34.60,15,62,4,14.33,17.66,29.30,45.72,buy,12.63
-IN,COALINDIA.NS,COAL INDIA LTD,Energy,387.50,-0.77,-7.26,17.60,-36,71,0,7.24,28.33,64.20,41.67,buy,17.51
-IN,NTPC.NS,NTPC LTD,Utilities,322.00,-1.32,-2.42,16.70,-3,32,22,10.73,14.46,21.20,50.51,strong_buy,29.81
-US,MU,"Micron Technology, Inc.",Technology,678.12,-6.73,-34.02,16.70,-40,74,-4,9.12,88.26,379.30,43.90,strong_buy,118.40
-IN,SHRIRAMFIN.NS,SHRIRAM FINANCE LIMITED,Financial Services,903.95,-1.35,-13.66,12.50,-43,56,31,15.00,14.75,37.90,40.76,none,24.69
-IN,HINDALCO.NS,HINDALCO  INDUSTRIES  LTD,Basic Materials,907.50,-0.74,-10.12,9.70,-44,50,31,10.74,13.03,38.80,46.14,buy,23.11
-US,T,AT&T Inc.,Communication Services,22.98,0.35,-8.63,7.20,6,9,4,12.29,11.61,5.30,56.24,buy,19.39
-IN,ONGC.NS,OIL AND NATURAL GAS CORP.,Energy,222.13,-0.59,-6.47,3.50,-54,47,27,5.75,12.14,25.60,43.62,buy,29.23
-US,NVDA,NVIDIA Corporation,Technology,130.87,-5.72,-41.49,3.30,-65,68,-9,14.06,117.36,103.20,31.81,buy,82.05
-IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,237.90,-0.56,-12.12,0.30,-57,41,30,8.63,48.20,-34.20,41.95,none,27.04
+IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1427.00,-1.86,12.10,52.70,63,58,9,14.89,13.88,21.10,61.97,strong_buy,12.65
+US,COP,ConocoPhillips,Energy,136.01,-0.96,-0.38,34.60,15,62,4,14.33,17.66,29.30,45.72,buy,12.82
+IN,HINDALCO.NS,HINDALCO  INDUSTRIES  LTD,Basic Materials,924.70,-0.13,-8.54,24.70,-6,50,31,10.72,13.03,38.80,51.30,none,20.82
+IN,COALINDIA.NS,COAL INDIA LTD,Energy,391.10,0.15,-5.84,18.90,-30,71,-6,7.22,28.33,64.20,45.89,buy,16.43
+US,MU,"Micron Technology, Inc.",Technology,678.12,-6.73,-34.02,18.70,-40,74,9,9.12,88.26,379.30,43.90,strong_buy,117.19
+IN,NTPC.NS,NTPC LTD,Utilities,322.50,-1.90,-3.01,13.80,-10,32,22,10.52,14.46,21.20,50.42,strong_buy,29.61
+IN,ONGC.NS,OIL AND NATURAL GAS CORP.,Energy,225.00,-0.43,-4.11,13.50,-29,47,27,5.72,12.14,25.60,49.44,buy,27.59
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,242.35,-1.48,-10.93,9.30,-34,41,30,8.50,48.20,-34.20,47.20,none,24.70
+US,T,AT&T Inc.,Communication Services,22.98,0.35,-8.63,8.50,6,9,14,12.29,11.61,5.30,56.24,buy,19.39
+US,NVDA,NVIDIA Corporation,Technology,130.87,-5.72,-41.49,7.30,-65,68,18,14.06,117.36,103.20,31.81,buy,80.78
+IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,299.50,2.01,-5.13,4.30,-13,17,14,8.10,16.17,42.10,48.21,buy,11.55
 US,JPM,JP Morgan Chase & Co.,Financial Services,314.78,-0.97,-11.26,-5.20,-44,28,0,13.20,18.01,10.20,37.31,buy,18.54
-IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,292.40,0.60,-8.51,-7.20,-42,17,14,7.94,16.17,42.10,41.33,buy,14.26
-US,ORCL,Oracle Corporation,Technology,94.80,-2.79,-41.35,-8.20,-65,38,4,14.86,41.19,29.60,33.68,strong_buy,149.14
-US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,801.50,-2.20,-22.09,-8.30,-61,30,18,11.52,17.71,23.30,37.40,buy,27.59
-US,ADBE,Adobe Inc.,Technology,214.91,-1.69,-15.68,-9.30,-65,34,9,12.00,61.90,12.90,34.24,hold,22.79
-US,QCOM,QUALCOMM Incorporated,Technology,155.93,-3.73,-11.60,-9.70,-55,24,9,12.28,52.81,-8.40,41.22,hold,18.92
-US,WFC,Wells Fargo & Company,Financial Services,79.85,-0.92,-10.95,-9.80,-56,24,14,11.20,12.91,0.40,39.87,buy,21.23
-US,BAC,Bank of America Corporation,Financial Services,46.54,-0.56,-25.74,-21.70,-72,14,4,11.11,10.73,3.40,30.83,buy,32.89
+US,QCOM,QUALCOMM Incorporated,Technology,155.93,-3.73,-11.60,-8.40,-55,24,18,12.28,52.81,-8.40,41.22,hold,18.92
+US,ADBE,Adobe Inc.,Technology,214.91,-1.69,-15.68,-9.30,-65,34,9,12.00,61.90,12.90,34.24,hold,22.15
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,801.50,-2.20,-22.09,-9.60,-61,30,9,11.52,17.71,23.30,37.40,buy,27.59
+US,WFC,Wells Fargo & Company,Financial Services,79.85,-0.92,-10.95,-10.40,-56,24,9,11.20,12.91,0.40,39.87,buy,21.23
+US,ORCL,Oracle Corporation,Technology,94.80,-2.79,-41.35,-10.90,-65,38,-14,14.86,41.19,29.60,33.68,strong_buy,149.14
+US,BAC,Bank of America Corporation,Financial Services,46.54,-0.56,-25.74,-21.70,-72,14,4,11.11,10.73,3.40,30.83,buy,32.33
