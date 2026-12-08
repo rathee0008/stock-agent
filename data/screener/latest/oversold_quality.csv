@@ -1,9 +1,10 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,MSFT,Microsoft Corporation,Technology,450.00,-3.66,-8.90,26.60,7,54,-4,23.49,34.22,18.80,27.05,strong_buy,41.37
-US,NVDA,NVIDIA Corporation,Technology,138.81,-7.81,-38.51,7.70,-59,68,4,14.91,117.36,103.20,34.56,buy,72.26
-IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10027.00,-1.41,-17.34,7.40,-42,46,22,21.39,35.56,57.40,35.72,buy,20.33
-US,INTU,Intuit Inc.,Technology,276.65,1.52,-13.26,2.70,-53,50,9,15.75,25.64,12.10,35.55,buy,28.76
-US,NFLX,"Netflix, Inc.",Communication Services,57.98,-3.01,-24.48,-1.40,-51,38,14,16.76,53.46,11.80,36.37,buy,45.82
-US,CRM,"Salesforce, Inc.",Technology,180.23,-1.45,-27.65,-9.10,-39,22,-22,16.40,19.03,13.40,29.58,buy,41.24
-US,ADBE,Adobe Inc.,Technology,218.60,0.36,-15.03,-9.50,-65,34,9,12.21,61.90,12.90,36.62,hold,21.06
-US,ORCL,Oracle Corporation,Technology,97.52,-9.44,-40.00,-18.10,-79,30,0,15.29,41.19,29.60,35.20,strong_buy,142.19
+US,MSFT,Microsoft Corporation,Technology,458.57,1.90,-6.73,20.80,-10,54,4,23.93,34.22,18.80,32.46,strong_buy,38.73
+IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10027.00,-1.41,-17.34,6.30,-42,46,15,21.65,35.56,57.40,35.72,buy,20.33
+US,NVDA,NVIDIA Corporation,Technology,130.87,-5.72,-41.49,3.30,-65,68,-9,14.06,117.36,103.20,31.81,buy,82.05
+US,INTU,Intuit Inc.,Technology,273.77,-1.04,-12.80,0.20,-59,50,9,15.58,25.64,12.10,34.37,buy,30.11
+US,CRM,"Salesforce, Inc.",Technology,180.21,-0.01,-26.19,-4.10,-38,22,9,16.49,19.03,13.40,29.57,buy,41.34
+US,JPM,JP Morgan Chase & Co.,Financial Services,314.78,-0.97,-11.26,-5.20,-44,28,0,13.20,18.01,10.20,37.31,buy,18.54
+US,ORCL,Oracle Corporation,Technology,94.80,-2.79,-41.35,-8.20,-65,38,4,14.86,41.19,29.60,33.68,strong_buy,149.14
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,801.50,-2.20,-22.09,-8.30,-61,30,18,11.52,17.71,23.30,37.40,buy,27.59
+US,ADBE,Adobe Inc.,Technology,214.91,-1.69,-15.68,-9.30,-65,34,9,12.00,61.90,12.90,34.24,hold,22.79

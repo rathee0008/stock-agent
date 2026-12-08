@@ -1,0 +1,10 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,MSFT,Microsoft Corporation,Technology,458.57,1.90,-6.73,20.80,-10,54,4,23.93,34.22,18.80,32.46,strong_buy,38.73
+IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10027.00,-1.41,-17.34,6.30,-42,46,15,21.65,35.56,57.40,35.72,buy,20.33
+US,NVDA,NVIDIA Corporation,Technology,130.87,-5.72,-41.49,3.30,-65,68,-9,14.06,117.36,103.20,31.81,buy,82.05
+US,INTU,Intuit Inc.,Technology,273.77,-1.04,-12.80,0.20,-59,50,9,15.58,25.64,12.10,34.37,buy,30.11
+US,CRM,"Salesforce, Inc.",Technology,180.21,-0.01,-26.19,-4.10,-38,22,9,16.49,19.03,13.40,29.57,buy,41.34
+US,JPM,JP Morgan Chase & Co.,Financial Services,314.78,-0.97,-11.26,-5.20,-44,28,0,13.20,18.01,10.20,37.31,buy,18.54
+US,ORCL,Oracle Corporation,Technology,94.80,-2.79,-41.35,-8.20,-65,38,4,14.86,41.19,29.60,33.68,strong_buy,149.14
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,801.50,-2.20,-22.09,-8.30,-61,30,18,11.52,17.71,23.30,37.40,buy,27.59
+US,ADBE,Adobe Inc.,Technology,214.91,-1.69,-15.68,-9.30,-65,34,9,12.00,61.90,12.90,34.24,hold,22.79

@@ -1,19 +1,18 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1443.00,2.52,15.08,56.10,81,50,9,15.06,13.88,21.10,67.32,strong_buy,11.23
-IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1663.00,1.22,16.58,43.10,50,50,4,20.42,16.49,15.80,64.83,strong_buy,7.65
-IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,862.10,0.01,23.02,40.30,57,36,9,18.84,11.00,80.80,67.85,none,12.06
-IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,529.95,2.44,25.14,39.40,55,30,27,24.56,11.83,20.70,73.05,buy,-4.85
-IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3354.30,-2.63,17.60,39.30,54,26,0,94.35,27.06,21.90,63.16,buy,2.09
-US,ACN,Accenture plc,Technology,256.63,2.78,43.34,38.50,58,28,18,18.93,26.02,6.20,60.54,buy,-5.45
-IN,DLF.NS,DLF LIMITED,Real Estate,799.00,-0.26,18.63,36.80,49,8,90,43.45,10.31,-23.30,68.22,strong_buy,2.56
-US,DIS,Walt Disney Company (The),Communication Services,130.03,0.06,23.77,34.30,47,30,14,23.10,9.13,15.50,71.11,buy,1.01
-US,AMGN,Amgen Inc.,Healthcare,485.35,1.64,23.45,34.20,55,24,9,28.14,78.35,8.50,63.40,hold,-8.57
-US,LLY,Eli Lilly and Company,Healthcare,1424.07,2.38,26.71,33.50,47,28,14,46.22,86.02,38.60,59.62,buy,4.76
-US,V,Visa Inc.,Financial Services,430.97,0.15,16.91,32.10,56,22,0,34.98,63.51,13.20,60.48,strong_buy,5.86
-US,COST,Costco Wholesale Corporation,Consumer Defensive,1105.04,0.89,21.41,29.90,58,10,14,52.70,28.40,11.10,64.37,none,-0.35
-US,TMO,Thermo Fisher Scientific Inc,Healthcare,705.92,1.64,17.06,28.00,56,8,14,37.23,13.38,9.10,55.67,strong_buy,7.13
-US,PG,Procter & Gamble Company (The),Consumer Defensive,175.88,0.42,20.81,27.50,47,10,27,26.49,29.61,4.00,69.38,buy,1.18
-US,IBM,International Business Machines,Technology,270.61,-1.48,16.60,25.50,31,28,4,23.09,34.77,4.70,68.16,buy,-3.81
-US,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,239.53,0.61,19.29,22.40,36,6,36,20.09,,9.30,70.84,buy,4.33
-US,ABBV,AbbVie Inc.,Healthcare,289.55,1.38,16.39,21.90,32,16,14,49.75,,10.30,51.58,buy,9.53
-US,BRK-B,Berkshire Hathaway Inc. New,Financial Services,581.95,1.30,15.05,21.60,38,14,0,16.29,10.57,11.20,62.19,hold,-2.97
+IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1443.00,2.52,15.08,56.10,81,50,9,15.17,13.88,21.10,67.32,strong_buy,11.23
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1663.00,1.22,16.58,43.10,50,50,4,20.72,16.49,15.80,64.83,strong_buy,7.65
+IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,862.10,0.01,23.02,39.60,57,36,4,18.99,11.00,80.80,67.85,none,12.06
+IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3354.30,-2.63,17.60,39.30,54,26,0,93.42,27.06,21.90,63.16,buy,2.09
+IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,529.95,2.44,25.14,38.70,55,30,22,24.21,11.83,20.70,73.05,buy,-4.85
+IN,DLF.NS,DLF LIMITED,Real Estate,799.00,-0.26,18.63,36.80,49,8,90,42.62,10.31,-23.30,68.22,strong_buy,2.56
+US,LLY,Eli Lilly and Company,Healthcare,1428.54,0.31,27.07,35.40,49,28,22,46.37,86.02,38.60,60.28,buy,4.44
+US,AMGN,Amgen Inc.,Healthcare,481.26,-0.84,23.00,34.80,60,24,0,27.90,78.35,8.50,60.72,hold,-7.70
+US,V,Visa Inc.,Financial Services,433.56,0.60,18.01,34.30,58,22,9,35.19,63.51,13.20,62.08,strong_buy,5.23
+US,DIS,Walt Disney Company (The),Communication Services,132.94,2.24,27.61,33.60,48,30,4,23.61,9.13,15.50,74.74,buy,-1.20
+US,MA,Mastercard Incorporated,Financial Services,674.55,0.97,18.86,32.40,58,16,14,35.30,231.37,14.00,63.52,strong_buy,8.38
+US,ACN,Accenture plc,Technology,247.95,-3.38,41.04,32.30,46,28,9,18.29,26.02,6.20,54.98,buy,-1.69
+US,PG,Procter & Gamble Company (The),Consumer Defensive,176.77,0.51,23.93,29.00,51,10,27,26.62,29.61,4.00,70.79,buy,0.67
+US,TMO,Thermo Fisher Scientific Inc,Healthcare,709.34,0.48,17.11,29.00,58,8,14,37.41,13.38,9.10,56.73,strong_buy,6.73
+US,COST,Costco Wholesale Corporation,Consumer Defensive,1096.73,-0.75,21.51,28.90,51,10,27,52.83,28.40,11.10,60.38,none,0.40
+US,SHOP,Shopify Inc.,Technology,147.02,3.78,15.96,25.60,28,26,18,90.20,16.83,31.60,52.43,buy,20.24
+US,ABBV,AbbVie Inc.,Healthcare,289.37,-0.06,15.33,22.00,34,16,9,49.72,,10.30,51.36,buy,9.60
