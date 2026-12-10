@@ -1,0 +1,5 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,NVDA,NVIDIA Corporation,Technology,129.86,-0.77,-40.53,-3.30,-83,68,-4,14.37,117.36,103.20,31.47,buy,82.19
+US,JPM,JP Morgan Chase & Co.,Financial Services,311.53,-1.03,-11.89,-6.90,-45,28,-9,13.26,18.01,10.20,34.96,buy,19.70
+US,CRM,"Salesforce, Inc.",Technology,183.38,1.76,-24.53,-8.20,-50,22,14,15.30,19.03,13.40,33.51,buy,37.60
+US,ORCL,Oracle Corporation,Technology,97.18,2.51,-36.46,-8.90,-64,36,4,15.19,41.19,29.60,36.27,strong_buy,135.35

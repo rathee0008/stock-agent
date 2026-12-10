@@ -1,5 +1,5 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,MSFT,Microsoft Corporation,Technology,459.92,-3.56,-7.20,20.00,-9,54,-4,24.01,34.22,18.80,36.93,strong_buy,38.40
-US,NVDA,NVIDIA Corporation,Technology,133.45,2.76,-38.87,2.90,-71,68,4,14.44,117.36,103.20,34.18,buy,77.29
-US,ADBE,Adobe Inc.,Technology,211.21,-4.25,-16.26,-2.30,-51,34,18,11.49,61.90,12.90,34.64,hold,24.29
-US,CRM,"Salesforce, Inc.",Technology,177.52,-3.20,-28.34,-9.40,-52,22,9,15.55,19.03,13.40,30.15,buy,42.14
+US,NVDA,NVIDIA Corporation,Technology,129.86,-0.77,-40.53,-3.30,-83,68,-4,14.37,117.36,103.20,31.47,buy,82.19
+US,JPM,JP Morgan Chase & Co.,Financial Services,311.53,-1.03,-11.89,-6.90,-45,28,-9,13.26,18.01,10.20,34.96,buy,19.70
+US,CRM,"Salesforce, Inc.",Technology,183.38,1.76,-24.53,-8.20,-50,22,14,15.30,19.03,13.40,33.51,buy,37.60
+US,ORCL,Oracle Corporation,Technology,97.18,2.51,-36.46,-8.90,-64,36,4,15.19,41.19,29.60,36.27,strong_buy,135.35
