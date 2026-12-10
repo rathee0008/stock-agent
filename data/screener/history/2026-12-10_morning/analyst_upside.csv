@@ -1,0 +1,35 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,PLTR,Palantir Technologies Inc.,Technology,184.59,-2.03,6.51,41.80,52,38,27,121.41,40.91,95.90,57.18,buy,20.84
+US,ANET,"Arista Networks, Inc.",Technology,192.02,-1.53,2.24,34.40,40,38,9,51.48,33.52,58.50,52.41,strong_buy,29.83
+US,META,"Meta Platforms, Inc.",Communication Services,648.29,-0.44,-2.60,27.40,15,52,-14,21.78,32.26,26.10,53.70,strong_buy,30.02
+IN,BAJAJFINSV.NS,BAJAJ FINSERV LTD.,Financial Services,1835.50,0.25,-5.29,25.00,23,26,27,27.74,15.22,17.20,51.65,buy,20.78
+US,SHOP,Shopify Inc.,Technology,146.31,-5.04,9.28,21.90,20,26,14,88.13,16.83,31.60,50.65,buy,20.95
+US,MU,"Micron Technology, Inc.",Technology,736.14,-0.40,-20.33,20.50,-35,74,9,8.91,88.26,379.30,49.70,strong_buy,97.05
+US,BLK,"BlackRock, Inc.",Financial Services,1112.62,-2.36,4.41,15.70,-6,40,0,25.24,11.61,19.10,39.73,strong_buy,23.44
+US,AVGO,Broadcom Inc.,Technology,325.58,2.91,-5.55,13.30,-25,46,18,41.31,46.92,96.70,49.55,strong_buy,55.85
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,251.45,-2.37,-0.83,12.50,-4,28,9,20.00,27.42,12.10,45.60,strong_buy,29.91
+US,TXN,Texas Instruments Incorporated,Technology,271.98,-4.41,3.25,11.40,-13,32,14,34.24,39.72,27.70,44.93,buy,25.84
+IN,RELIANCE.NS,RELIANCE INDUSTRIES LTD,Energy,1278.80,-3.48,-1.24,11.00,-11,28,18,21.26,8.76,29.80,38.01,strong_buy,25.38
+IN,POLYCAB.NS,POLYCAB INDIA LIMITED,Industrials,7450.00,-1.19,-11.03,7.80,-38,36,45,35.50,26.77,52.80,44.21,buy,31.81
+US,INTU,Intuit Inc.,Technology,273.96,-3.68,-19.22,7.50,-44,50,18,15.58,25.64,12.10,37.17,buy,30.02
+US,MSFT,Microsoft Corporation,Technology,445.39,-2.73,-11.88,7.00,-43,54,0,23.24,34.22,18.80,33.10,strong_buy,42.92
+US,AMAT,"Applied Materials, Inc.",Technology,304.68,-6.53,-28.18,6.00,-47,52,9,23.44,43.37,53.10,39.60,strong_buy,82.86
+US,LRCX,Lam Research Corporation,Technology,182.36,-4.88,-33.32,5.30,-47,52,4,27.19,70.12,54.40,38.63,strong_buy,94.89
+US,GOOGL,Alphabet Inc.,Communication Services,272.91,-3.41,-21.89,4.50,-41,42,14,14.41,44.29,24.70,38.98,strong_buy,43.88
+US,NFLX,"Netflix, Inc.",Communication Services,60.13,0.32,-25.14,4.30,-37,38,14,17.23,53.46,11.80,45.48,buy,39.83
+IN,ONGC.NS,OIL AND NATURAL GAS CORP.,Energy,221.40,-0.09,-6.19,1.50,-59,47,27,5.72,12.14,25.60,43.27,buy,29.66
+US,NVDA,NVIDIA Corporation,Technology,126.52,-4.74,-40.03,-0.20,-77,68,0,13.29,117.36,103.20,31.36,buy,86.24
+US,BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,153.43,-1.28,-12.50,-0.70,-29,20,14,16.20,,-1.30,50.18,buy,39.79
+IN,NTPC.NS,NTPC LTD,Utilities,313.55,-1.34,-5.21,-0.80,-46,32,22,10.43,14.46,21.20,43.27,strong_buy,33.31
+US,CRM,"Salesforce, Inc.",Technology,168.78,-3.43,-34.94,-1.50,-38,30,0,14.78,19.03,13.40,26.04,buy,49.51
+US,ORCL,Oracle Corporation,Technology,97.71,-1.65,-32.52,-5.40,-65,44,4,14.99,41.19,29.60,37.50,strong_buy,132.83
+US,ISRG,"Intuitive Surgical, Inc.",Healthcare,396.26,-3.97,4.85,-5.50,-24,6,9,48.86,17.93,21.70,36.66,buy,23.08
+US,JPM,JP Morgan Chase & Co.,Financial Services,305.18,-2.40,-12.84,-6.00,-48,28,4,12.75,18.01,10.20,31.34,buy,22.20
+US,CAT,"Caterpillar, Inc.",Industrials,536.66,-6.65,-31.55,-8.40,-50,30,-14,20.64,56.14,17.30,36.96,buy,49.60
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,799.43,-2.06,-19.12,-11.50,-62,30,0,11.49,17.71,23.30,38.36,buy,26.82
+US,BAC,Bank of America Corporation,Financial Services,45.51,-2.01,-23.48,-13.30,-47,14,-4,10.89,10.73,3.40,26.41,buy,35.34
+US,WFC,Wells Fargo & Company,Financial Services,77.15,-2.80,-13.03,-13.70,-61,24,0,10.82,12.91,0.40,31.55,buy,25.47
+US,T,AT&T Inc.,Communication Services,22.25,-0.38,-16.09,-15.50,-51,9,4,12.22,11.61,5.30,44.24,buy,22.55
+US,AMD,"Advanced Micro Devices, Inc.",Technology,417.05,-4.75,-15.48,-15.90,-62,20,0,89.10,11.96,44.70,42.17,strong_buy,55.10
+IN,TATASTEEL.NS,TATA STEEL LIMITED,Basic Materials,162.16,-0.97,-11.94,-17.20,-59,10,14,17.63,11.69,11.50,38.66,buy,26.12
+US,UBER,"Uber Technologies, Inc.",Technology,61.15,-0.69,-15.81,-19.00,-58,8,4,36.83,12.33,9.60,30.26,buy,58.59
