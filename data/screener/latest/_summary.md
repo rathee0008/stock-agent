@@ -1,18 +1,18 @@
-# Screener results — 2026-12-11 evening (IST)
+# Screener results — 2026-12-12 morning (IST)
 
 Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 30 | AXISBANK.NS, EICHERMOT.NS, HEROMOTOCO.NS, TCS.NS, HAL.NS |
-| Quality compounders | 35 | EICHERMOT.NS, HEROMOTOCO.NS, HAL.NS, BEL.NS, BAJFINANCE.NS |
-| GARP (growth at fair price) | 10 | HEROMOTOCO.NS, ICICIBANK.NS, BAJFINANCE.NS, TECHM.NS, M&M.NS |
-| Deep value | 22 | AXISBANK.NS, SBIN.NS, COP, MU, COALINDIA.NS |
-| Cheap and profitable | 22 | INFY.NS, COP, XOM, JSWSTEEL.NS, WIPRO.NS |
-| Momentum breakout | 16 | AXISBANK.NS, TCS.NS, HAL.NS, DIVISLAB.NS, ICICIBANK.NS |
-| Strong technicals | 25 | AXISBANK.NS, INDUSINDBK.NS, EICHERMOT.NS, TCS.NS, HAL.NS |
-| Oversold quality | 12 | UNP, BLK, MSFT, LRCX, NVDA |
-| Relative strength leaders | 17 | AXISBANK.NS, DIVISLAB.NS, ICICIBANK.NS, HCLTECH.NS, TECHM.NS |
-| Growth acceleration | 20 | AXISBANK.NS, EICHERMOT.NS, HEROMOTOCO.NS, BEL.NS, BAJFINANCE.NS |
-| Analyst upside | 35 | META, ANET, PLTR, SHOP, MU |
-| Large-cap safety | 53 | AXISBANK.NS, EICHERMOT.NS, HEROMOTOCO.NS, ICICIBANK.NS, SBIN.NS |
+| Quality momentum | 33 | HAL.NS, META, AXISBANK.NS, EICHERMOT.NS, HCLTECH.NS |
+| Quality compounders | 36 | HAL.NS, META, EICHERMOT.NS, TCS.NS, BEL.NS |
+| GARP (growth at fair price) | 14 | META, HEROMOTOCO.NS, ICICIBANK.NS, BAJFINANCE.NS, TECHM.NS |
+| Deep value | 21 | COP, CVX, MU, HINDALCO.NS, COALINDIA.NS |
+| Cheap and profitable | 22 | INFY.NS, WIPRO.NS, COP, JSWSTEEL.NS, MU |
+| Momentum breakout | 17 | HAL.NS, AXISBANK.NS, HCLTECH.NS, TCS.NS, DIVISLAB.NS |
+| Strong technicals | 28 | HAL.NS, META, INDUSINDBK.NS, AXISBANK.NS, EICHERMOT.NS |
+| Oversold quality | 13 | COP, CVX, BLK, MSFT, XOM |
+| Relative strength leaders | 16 | HCLTECH.NS, TCS.NS, DIVISLAB.NS, ICICIBANK.NS, TECHM.NS |
+| Growth acceleration | 23 | META, AXISBANK.NS, EICHERMOT.NS, BEL.NS, HEROMOTOCO.NS |
+| Analyst upside | 35 | META, ANET, AVGO, CVX, BAJAJFINSV.NS |
+| Large-cap safety | 52 | HAL.NS, META, AXISBANK.NS, EICHERMOT.NS, HCLTECH.NS |
