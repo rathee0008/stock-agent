@@ -1,14 +1,16 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,COP,ConocoPhillips,Energy,130.23,-3.68,-7.78,25.60,-1,62,-14,13.65,17.66,29.30,35.97,buy,17.87
-US,CVX,Chevron Corporation,Energy,200.28,-4.66,-8.03,25.10,-9,59,14,14.68,13.85,34.80,31.44,buy,21.41
-US,BLK,"BlackRock, Inc.",Financial Services,1096.12,0.46,3.54,15.70,-8,40,4,24.96,11.61,19.10,37.39,strong_buy,25.30
-US,MSFT,Microsoft Corporation,Technology,440.85,-0.17,-11.32,7.30,-44,54,4,23.01,34.22,18.80,32.03,strong_buy,44.39
-US,XOM,ExxonMobil Holdings Corporation,Energy,154.00,-4.35,-9.05,6.10,-42,48,9,15.79,15.53,32.60,32.10,buy,19.66
-US,NVDA,NVIDIA Corporation,Technology,128.11,2.02,-39.62,-0.90,-77,68,-4,13.76,117.36,103.20,33.05,buy,81.56
-US,CRM,"Salesforce, Inc.",Technology,165.78,-2.15,-35.15,-1.00,-38,30,4,14.52,19.03,13.40,24.75,buy,51.05
-US,NEE,"NextEra Energy, Inc.",Utilities,80.97,-1.77,-0.12,-1.40,-37,24,18,14.67,14.06,1.60,34.25,buy,16.80
-US,GOOGL,Alphabet Inc.,Communication Services,266.96,-1.84,-22.61,-2.40,-50,42,-9,14.10,44.29,24.70,36.22,strong_buy,46.90
-US,ADBE,Adobe Inc.,Technology,206.79,1.36,-19.77,-3.50,-50,34,9,11.32,61.33,10.80,33.97,hold,12.69
-US,JPM,JP Morgan Chase & Co.,Financial Services,303.42,0.08,-13.92,-5.00,-49,28,14,12.73,18.01,10.20,30.52,buy,22.91
-US,WFC,Wells Fargo & Company,Financial Services,76.36,-0.58,-14.89,-7.40,-47,24,4,10.71,12.91,0.40,29.62,buy,26.76
-US,CAT,"Caterpillar, Inc.",Industrials,534.55,0.82,-31.78,-7.50,-51,30,-4,20.98,56.14,17.30,37.21,buy,49.32
+US,COP,ConocoPhillips,Energy,128.37,-5.05,-9.10,22.50,-10,62,-9,13.46,17.66,29.30,33.62,buy,19.58
+US,CVX,Chevron Corporation,Energy,198.47,-5.53,-8.86,18.00,-26,59,14,14.57,13.85,34.80,29.91,buy,22.52
+US,BLK,"BlackRock, Inc.",Financial Services,1087.12,-0.36,2.69,16.00,-8,40,9,24.75,11.61,19.10,35.17,strong_buy,26.33
+US,MSFT,Microsoft Corporation,Technology,439.91,-0.38,-11.51,8.60,-44,54,14,22.96,34.22,18.80,31.81,strong_buy,44.70
+US,XOM,ExxonMobil Holdings Corporation,Energy,152.54,-5.26,-9.91,5.70,-43,48,9,15.65,15.53,32.60,30.54,buy,20.80
+US,GOOGL,Alphabet Inc.,Communication Services,268.85,-1.15,-22.07,1.10,-49,42,14,14.19,44.29,24.70,37.06,strong_buy,45.87
+US,ADBE,Adobe Inc.,Technology,207.89,1.90,-19.35,-0.10,-42,34,9,11.16,61.33,10.80,35.08,hold,12.09
+US,NVDA,NVIDIA Corporation,Technology,127.53,1.56,-39.89,-0.90,-77,68,-4,13.48,117.36,103.20,32.60,buy,82.39
+US,CRM,"Salesforce, Inc.",Technology,164.55,-2.87,-35.63,-1.10,-38,30,4,14.41,19.03,13.40,24.26,buy,52.18
+US,NEE,"NextEra Energy, Inc.",Utilities,80.04,-2.90,-1.27,-1.80,-38,24,18,14.42,14.06,1.60,31.81,buy,18.16
+US,JPM,JP Morgan Chase & Co.,Financial Services,302.90,-0.09,-14.07,-6.40,-49,28,4,12.71,18.01,10.20,30.04,buy,23.12
+US,WFC,Wells Fargo & Company,Financial Services,75.61,-1.56,-15.73,-7.40,-42,24,-9,10.60,12.91,0.40,27.94,buy,28.03
+US,CAT,"Caterpillar, Inc.",Industrials,530.00,-0.04,-32.36,-7.60,-51,30,-4,20.80,56.14,17.30,35.88,buy,50.61
+US,ORCL,Oracle Corporation,Technology,97.18,0.43,-30.76,-8.50,-65,36,9,15.23,41.19,29.60,37.37,strong_buy,130.84
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,792.53,0.24,-18.85,-12.10,-62,30,-4,11.40,17.71,23.30,37.43,buy,27.93
