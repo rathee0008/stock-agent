@@ -1,0 +1,12 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1678.40,0.26,21.23,40.90,48,50,-4,20.48,16.49,15.80,65.37,strong_buy,6.82
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1103.50,0.68,5.75,39.30,35,34,68,31.47,19.03,26.70,56.76,buy,7.23
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,949.00,-0.68,24.39,38.70,61,30,4,30.95,19.19,15.60,59.21,buy,-1.72
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3525.00,1.29,12.84,36.10,38,36,31,20.21,20.07,25.60,64.81,strong_buy,13.44
+US,CSCO,"Cisco Systems, Inc.",Technology,118.44,-0.48,7.44,30.40,48,22,9,31.50,30.38,24.40,66.13,buy,8.95
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1309.20,0.15,0.40,24.80,22,36,0,11.20,31.93,20.70,47.94,buy,7.32
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4175.50,0.29,5.58,24.50,32,20,18,32.82,17.88,16.90,58.98,strong_buy,8.70
+US,V,Visa Inc.,Financial Services,417.06,-2.71,12.74,24.50,31,22,14,33.85,63.51,13.20,45.22,strong_buy,9.89
+US,MA,Mastercard Incorporated,Financial Services,639.88,-2.55,13.11,22.40,26,16,31,33.48,231.37,14.00,42.64,strong_buy,14.62
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1862.50,-0.54,5.35,17.70,24,18,0,30.67,15.63,23.70,45.48,strong_buy,16.77
+US,TXN,Texas Instruments Incorporated,Technology,259.04,-1.07,0.35,-4.60,-49,32,4,33.60,39.72,27.70,41.15,buy,31.85
