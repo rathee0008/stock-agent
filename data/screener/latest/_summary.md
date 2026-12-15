@@ -1,18 +1,18 @@
-# Screener results — 2026-12-12 morning (IST)
+# Screener results — 2026-12-15 evening (IST)
 
 Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 36 | AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS, ICICIBANK.NS |
-| Quality compounders | 35 | META, EICHERMOT.NS, HEROMOTOCO.NS, HAL.NS, BEL.NS |
-| GARP (growth at fair price) | 14 | META, HEROMOTOCO.NS, ICICIBANK.NS, TECHM.NS, BAJFINANCE.NS |
-| Deep value | 20 | COP, COALINDIA.NS, MU, CVX, NTPC.NS |
-| Cheap and profitable | 22 | INFY.NS, WIPRO.NS, JSWSTEEL.NS, COP, COALINDIA.NS |
-| Momentum breakout | 17 | AXISBANK.NS, ICICIBANK.NS, HAL.NS, TCS.NS, DIVISLAB.NS |
-| Strong technicals | 29 | AXISBANK.NS, INDUSINDBK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS |
-| Oversold quality | 15 | COP, CVX, BLK, MSFT, XOM |
-| Relative strength leaders | 18 | AXISBANK.NS, ICICIBANK.NS, DIVISLAB.NS, DIS, SHOP |
-| Growth acceleration | 24 | AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS, BEL.NS |
-| Analyst upside | 35 | META, ANET, AVGO, PLTR, MU |
-| Large-cap safety | 50 | AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS, ICICIBANK.NS |
+| Quality momentum | 34 | AXISBANK.NS, HAL.NS, EICHERMOT.NS, TCS.NS, ICICIBANK.NS |
+| Quality compounders | 35 | HAL.NS, BEL.NS, EICHERMOT.NS, TCS.NS, META |
+| GARP (growth at fair price) | 14 | ICICIBANK.NS, TECHM.NS, HEROMOTOCO.NS, BAJFINANCE.NS, M&M.NS |
+| Deep value | 21 | HINDALCO.NS, CVX, MU, COALINDIA.NS, COP |
+| Cheap and profitable | 23 | HEROMOTOCO.NS, INFY.NS, JSWSTEEL.NS, WIPRO.NS, VZ |
+| Momentum breakout | 16 | AXISBANK.NS, HAL.NS, EICHERMOT.NS, TCS.NS, ICICIBANK.NS |
+| Strong technicals | 26 | AXISBANK.NS, HAL.NS, BEL.NS, EICHERMOT.NS, INDUSINDBK.NS |
+| Oversold quality | 18 | CVX, UNP, MSFT, COP, XOM |
+| Relative strength leaders | 21 | AXISBANK.NS, TCS.NS, ICICIBANK.NS, HCLTECH.NS, HDFCBANK.NS |
+| Growth acceleration | 20 | AXISBANK.NS, BEL.NS, EICHERMOT.NS, HDFCBANK.NS, HEROMOTOCO.NS |
+| Analyst upside | 35 | META, ANET, PLTR, AVGO, CVX |
+| Large-cap safety | 49 | AXISBANK.NS, HAL.NS, TCS.NS, ICICIBANK.NS, SBIN.NS |

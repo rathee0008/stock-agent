@@ -1,0 +1,15 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1672.70,-0.34,21.27,41.00,48,50,-4,20.54,16.49,15.80,63.89,strong_buy,7.18
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,969.25,2.13,25.79,39.10,62,30,4,31.31,19.19,15.60,63.13,buy,-3.77
+IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5362.00,1.99,2.69,37.90,37,40,34,17.90,26.93,22.50,47.57,buy,13.34
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1094.30,-0.83,5.78,37.00,29,34,68,31.46,19.03,26.70,54.52,buy,7.73
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3524.60,-0.01,13.44,36.30,38,36,31,20.21,20.07,25.60,64.76,strong_buy,13.45
+US,CSCO,"Cisco Systems, Inc.",Technology,119.01,1.22,10.46,28.00,47,22,-4,31.65,30.38,24.40,67.20,buy,8.43
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4239.60,1.54,7.86,26.80,38,20,18,32.65,17.88,16.90,64.07,strong_buy,7.05
+US,V,Visa Inc.,Financial Services,428.69,-0.17,15.57,25.90,33,22,18,34.80,63.51,13.20,54.88,strong_buy,6.90
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1313.20,0.31,3.81,24.90,22,36,0,11.24,31.93,20.70,49.07,buy,7.00
+US,MA,Mastercard Incorporated,Financial Services,656.65,-0.71,15.66,24.50,33,16,27,34.36,231.37,14.00,51.21,strong_buy,11.70
+US,UNP,Union Pacific Corporation,Industrials,284.20,-0.84,1.17,14.10,-7,30,22,22.36,38.75,15.30,37.79,buy,17.10
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,253.28,0.35,2.98,13.10,-2,28,9,20.15,27.42,12.10,47.46,strong_buy,29.19
+IN,ADANIPORTS.NS,ADANI PORT & SEZ LTD,Industrials,1842.80,-1.06,4.43,8.10,0,18,0,30.75,15.63,23.70,41.79,strong_buy,18.02
+US,TXN,Texas Instruments Incorporated,Technology,261.85,-5.08,0.45,-5.00,-50,32,4,33.96,39.72,27.70,42.04,buy,30.44

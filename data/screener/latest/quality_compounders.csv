@@ -1,36 +1,36 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,META,"Meta Platforms, Inc.",Communication Services,687.34,5.85,2.55,42.70,43,52,14,23.45,32.26,26.10,62.53,strong_buy,22.63
-IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8301.00,0.59,7.32,42.60,55,34,34,38.17,24.89,20.30,66.49,buy,3.29
-IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5502.50,1.73,5.45,42.30,40,40,54,18.36,26.93,22.50,52.86,buy,10.44
-IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5484.50,0.17,9.68,40.90,43,38,45,38.47,23.64,14.90,70.30,buy,3.84
-IN,BEL.NS,BHARAT ELECTRONICS LTD,Industrials,421.00,0.41,3.69,39.80,31,44,51,48.11,26.75,26.50,62.36,strong_buy,18.00
-IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,955.50,0.81,26.72,38.50,61,30,4,30.71,19.19,15.60,61.15,buy,-2.39
-IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1096.00,2.11,5.46,38.20,35,34,60,31.51,19.03,26.70,55.37,buy,7.26
-IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3480.00,2.17,10.48,35.50,36,36,31,20.16,20.07,25.60,62.09,strong_buy,14.90
-US,ANET,"Arista Networks, Inc.",Technology,189.56,0.79,-1.70,33.80,38,38,9,50.82,33.52,58.50,51.05,strong_buy,31.52
-US,CSCO,"Cisco Systems, Inc.",Technology,117.58,1.29,6.82,33.20,46,30,9,29.54,30.38,24.40,65.92,buy,9.75
-IN,CHOLAFIN.NS,CHOLAMANDALAM IN & FIN CO,Financial Services,1782.70,0.89,-2.53,32.30,27,48,0,24.43,20.58,32.00,53.03,strong_buy,8.71
-IN,BHARTIARTL.NS,BHARTI AIRTEL LIMITED,Communication Services,2024.00,1.20,11.53,30.90,41,28,14,40.33,21.39,16.70,46.21,strong_buy,17.59
-US,AVGO,Broadcom Inc.,Technology,350.80,8.72,3.40,29.80,19,46,9,37.68,46.92,96.70,57.41,strong_buy,43.67
-US,LLY,Eli Lilly and Company,Healthcare,1374.86,0.36,21.01,27.30,33,28,9,44.62,86.02,38.60,48.80,buy,9.80
-IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10450.00,2.20,-11.37,25.00,5,46,15,22.29,35.56,57.40,49.63,buy,15.38
-IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1307.20,-0.59,-0.21,25.00,22,36,0,11.19,31.93,20.70,47.40,buy,7.24
-IN,COALINDIA.NS,COAL INDIA LTD,Energy,389.55,0.95,-9.62,19.80,-30,71,0,7.20,28.33,64.20,45.49,buy,16.89
-US,MU,"Micron Technology, Inc.",Technology,756.75,6.62,-18.42,18.80,-36,74,0,10.18,88.26,379.30,51.65,strong_buy,89.19
-US,UNP,Union Pacific Corporation,Industrials,286.60,0.71,0.92,13.50,-7,30,18,23.09,38.75,15.30,39.88,buy,16.12
-US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,252.39,1.00,1.60,13.20,-2,28,9,20.08,27.42,12.10,46.68,strong_buy,29.42
-US,TXN,Texas Instruments Incorporated,Technology,275.85,2.25,4.71,10.30,-7,32,-9,35.78,39.72,27.70,46.72,buy,24.07
-US,INTU,Intuit Inc.,Technology,277.49,-0.65,-15.73,8.90,-39,50,14,15.79,25.64,12.10,38.63,buy,28.37
-US,MSFT,Microsoft Corporation,Technology,439.91,-0.38,-11.51,7.90,-44,54,9,22.96,34.22,18.80,31.81,strong_buy,44.70
-IN,POLYCAB.NS,POLYCAB INDIA LIMITED,Industrials,7428.00,-0.30,-11.08,7.40,-39,36,45,35.40,26.77,52.80,43.57,buy,31.91
-US,NFLX,"Netflix, Inc.",Communication Services,61.89,3.17,-20.55,6.80,-29,38,9,17.89,53.46,11.80,52.48,buy,35.42
-US,AMAT,"Applied Materials, Inc.",Technology,309.87,4.37,-26.43,5.30,-47,52,4,24.55,43.37,53.10,41.87,strong_buy,79.29
-US,LRCX,Lam Research Corporation,Technology,182.15,2.41,-32.75,3.90,-47,52,-4,27.15,70.12,54.40,39.42,strong_buy,93.28
-US,ADBE,Adobe Inc.,Technology,207.89,1.90,-19.35,0.60,-42,34,14,11.38,61.33,10.80,35.08,hold,12.09
-US,GOOGL,Alphabet Inc.,Communication Services,268.85,-1.15,-22.07,0.50,-49,42,9,14.19,44.29,24.70,37.06,strong_buy,45.87
-US,NVDA,NVIDIA Corporation,Technology,127.53,1.56,-39.89,-0.20,-77,68,0,13.70,117.36,103.20,32.60,buy,82.83
-US,CRM,"Salesforce, Inc.",Technology,164.55,-2.87,-35.63,-0.50,-38,30,9,14.41,19.03,13.40,24.26,buy,52.18
-IN,IRCTC.NS,INDIAN RAIL TOUR CORP LTD,Consumer Cyclical,441.40,0.47,-5.99,-4.50,-54,38,0,26.80,28.82,16.30,42.27,none,47.94
-US,JPM,JP Morgan Chase & Co.,Financial Services,302.90,-0.09,-14.07,-6.40,-49,28,4,12.71,18.01,10.20,30.04,buy,23.12
-US,CAT,"Caterpillar, Inc.",Industrials,530.00,-0.04,-32.36,-7.60,-51,30,-4,20.80,56.14,17.30,35.88,buy,50.61
-US,ORCL,Oracle Corporation,Technology,97.18,0.43,-30.76,-8.50,-65,36,9,15.23,41.19,29.60,37.37,strong_buy,130.84
+IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5452.00,-0.70,11.15,45.10,59,38,30,38.03,23.64,14.90,66.97,buy,4.88
+IN,BEL.NS,BHARAT ELECTRONICS LTD,Industrials,422.65,-0.41,4.53,45.00,44,44,51,48.31,26.75,26.50,62.52,strong_buy,17.54
+IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8478.50,1.81,12.60,44.50,60,34,34,38.99,24.89,20.30,71.59,buy,1.33
+IN,TCS.NS,TATA CONSULTANCY SERV LT,Technology,2657.20,1.63,20.74,41.80,67,30,9,18.63,45.57,11.20,60.43,buy,-8.92
+US,META,"Meta Platforms, Inc.",Communication Services,659.14,-4.10,-2.10,40.40,39,52,9,22.49,32.26,26.10,54.47,strong_buy,27.88
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,969.25,2.13,25.79,39.10,62,30,4,31.31,19.19,15.60,63.13,buy,-3.77
+IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5362.00,1.99,2.69,37.90,37,40,34,17.90,26.93,22.50,47.57,buy,13.34
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1094.30,-0.83,5.78,37.00,29,34,68,31.46,19.03,26.70,54.52,buy,7.73
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3524.60,-0.01,13.44,36.30,38,36,31,20.21,20.07,25.60,64.76,strong_buy,13.45
+US,ANET,"Arista Networks, Inc.",Technology,189.23,-0.17,-4.21,32.90,35,38,14,50.73,33.52,58.50,50.85,strong_buy,31.75
+IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10866.00,2.19,-6.95,32.20,27,40,22,23.18,35.56,57.40,59.74,buy,10.96
+IN,BHARTIARTL.NS,BHARTI AIRTEL LIMITED,Communication Services,2020.20,-0.19,9.85,31.00,41,28,14,39.78,21.39,16.70,45.65,strong_buy,17.81
+IN,CHOLAFIN.NS,CHOLAMANDALAM IN & FIN CO,Financial Services,1757.10,-1.19,-4.81,30.60,23,48,0,24.08,20.58,32.00,48.28,strong_buy,10.29
+US,LLY,Eli Lilly and Company,Healthcare,1363.35,-0.84,19.82,29.90,33,28,27,44.25,86.02,38.60,46.58,buy,10.73
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1313.20,0.31,3.81,24.90,22,36,0,11.24,31.93,20.70,49.07,buy,7.00
+US,AVGO,Broadcom Inc.,Technology,348.12,-0.76,2.54,21.70,3,46,0,37.39,46.92,96.70,56.41,strong_buy,44.53
+US,MU,"Micron Technology, Inc.",Technology,739.65,-2.26,-20.17,19.10,-37,74,4,9.95,88.26,379.30,50.08,strong_buy,88.55
+IN,COALINDIA.NS,COAL INDIA LTD,Energy,387.60,-0.04,-9.10,16.70,-36,71,-6,7.16,28.33,64.20,43.49,buy,17.25
+US,UNP,Union Pacific Corporation,Industrials,284.20,-0.84,1.17,14.10,-7,30,22,22.36,38.75,15.30,37.79,buy,17.10
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,253.28,0.35,2.98,13.10,-2,28,9,20.15,27.42,12.10,47.46,strong_buy,29.19
+US,MSFT,Microsoft Corporation,Technology,428.19,-2.66,-12.67,12.70,-32,54,9,22.35,34.22,18.80,29.07,strong_buy,48.66
+IN,POLYCAB.NS,POLYCAB INDIA LIMITED,Industrials,7480.00,0.70,-10.50,9.40,-34,36,45,35.64,26.77,52.80,45.57,buy,30.89
+US,INTU,Intuit Inc.,Technology,276.06,-0.52,-13.22,6.50,-45,50,14,15.71,25.64,12.10,37.90,buy,29.03
+US,AMAT,"Applied Materials, Inc.",Technology,297.27,-4.07,-28.43,5.30,-47,52,4,23.56,43.37,53.10,39.43,strong_buy,84.86
+US,LRCX,Lam Research Corporation,Technology,174.49,-4.21,-35.19,3.90,-47,52,-4,26.00,70.12,54.40,37.04,strong_buy,97.38
+US,ADBE,Adobe Inc.,Technology,204.93,-1.42,-18.19,0.60,-51,42,14,11.22,61.33,10.80,33.45,hold,13.71
+US,CRM,"Salesforce, Inc.",Technology,164.50,-0.03,-34.34,-0.40,-38,30,9,14.66,19.03,13.40,24.24,buy,51.42
+US,NVDA,NVIDIA Corporation,Technology,123.62,-3.07,-42.21,-0.90,-77,68,-4,13.28,117.36,103.20,31.08,buy,87.73
+US,NFLX,"Netflix, Inc.",Communication Services,59.41,-4.01,-22.25,-1.30,-43,38,-9,17.17,53.46,11.80,43.96,buy,41.07
+US,CAT,"Caterpillar, Inc.",Industrials,532.20,0.42,-32.01,-2.00,-51,38,9,20.98,56.14,17.30,36.59,buy,48.21
+US,JPM,JP Morgan Chase & Co.,Financial Services,294.09,-2.91,-15.71,-3.00,-39,28,0,12.34,18.01,10.20,25.36,buy,26.80
+US,ORCL,Oracle Corporation,Technology,98.60,1.46,-31.13,-3.90,-57,36,18,16.83,41.19,29.60,39.12,strong_buy,125.61
+IN,IRCTC.NS,INDIAN RAIL TOUR CORP LTD,Consumer Cyclical,438.20,-0.16,-5.34,-4.40,-54,38,0,26.67,28.82,16.30,39.78,none,49.02
+US,TXN,Texas Instruments Incorporated,Technology,261.85,-5.08,0.45,-5.00,-50,32,4,33.96,39.72,27.70,42.04,buy,30.44
+US,GOOGL,Alphabet Inc.,Communication Services,266.59,-0.84,-22.25,-6.30,-68,42,14,13.92,44.29,24.70,35.98,strong_buy,47.10
