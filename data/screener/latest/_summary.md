@@ -1,18 +1,18 @@
-# Screener results — 2026-12-16 evening (IST)
+# Screener results — 2026-12-16 morning (IST)
 
 Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 30 | EICHERMOT.NS, AXISBANK.NS, SBIN.NS, META, ICICIBANK.NS |
-| Quality compounders | 33 | BEL.NS, EICHERMOT.NS, META, HAL.NS, TECHM.NS |
-| GARP (growth at fair price) | 15 | ICICIBANK.NS, TECHM.NS, M&M.NS, BAJFINANCE.NS, LT.NS |
-| Deep value | 22 | SBIN.NS, HINDALCO.NS, MU, CVX, COALINDIA.NS |
-| Cheap and profitable | 22 | HEROMOTOCO.NS, JSWSTEEL.NS, WIPRO.NS, MU, VZ |
-| Momentum breakout | 16 | BEL.NS, EICHERMOT.NS, AXISBANK.NS, HAL.NS, ICICIBANK.NS |
-| Strong technicals | 26 | BEL.NS, INDUSINDBK.NS, EICHERMOT.NS, AXISBANK.NS, META |
-| Oversold quality | 17 | CVX, UNP, MSFT, XOM, COP |
-| Relative strength leaders | 19 | AXISBANK.NS, HAL.NS, ICICIBANK.NS, HDFCBANK.NS, HCLTECH.NS |
-| Growth acceleration | 18 | BEL.NS, EICHERMOT.NS, AXISBANK.NS, HDFCBANK.NS, M&M.NS |
-| Analyst upside | 35 | META, ANET, PLTR, AVGO, MU |
-| Large-cap safety | 46 | AXISBANK.NS, SBIN.NS, META, ICICIBANK.NS, HCLTECH.NS |
+| Quality momentum | 26 | EICHERMOT.NS, HAL.NS, AXISBANK.NS, META, LT.NS |
+| Quality compounders | 33 | EICHERMOT.NS, BEL.NS, HAL.NS, META, BAJFINANCE.NS |
+| GARP (growth at fair price) | 13 | LT.NS, BAJFINANCE.NS, TECHM.NS, ICICIBANK.NS, M&M.NS |
+| Deep value | 22 | SBIN.NS, HINDALCO.NS, MU, CVX, COP |
+| Cheap and profitable | 24 | TCS.NS, HEROMOTOCO.NS, JSWSTEEL.NS, WIPRO.NS, MU |
+| Momentum breakout | 15 | EICHERMOT.NS, BEL.NS, HAL.NS, DIVISLAB.NS, AXISBANK.NS |
+| Strong technicals | 26 | EICHERMOT.NS, BEL.NS, HAL.NS, INDUSINDBK.NS, DIVISLAB.NS |
+| Oversold quality | 20 | CVX, COP, UNP, MSFT, XOM |
+| Relative strength leaders | 17 | HAL.NS, DIVISLAB.NS, AXISBANK.NS, HDFCBANK.NS, DLF.NS |
+| Growth acceleration | 20 | EICHERMOT.NS, BEL.NS, INDUSINDBK.NS, DIVISLAB.NS, AXISBANK.NS |
+| Analyst upside | 37 | META, ANET, HINDALCO.NS, AVGO, PLTR |
+| Large-cap safety | 44 | EICHERMOT.NS, HAL.NS, AXISBANK.NS, META, LT.NS |

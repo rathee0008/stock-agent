@@ -4,15 +4,15 @@ Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 31 | AXISBANK.NS, TCS.NS, EICHERMOT.NS, ICICIBANK.NS, HCLTECH.NS |
-| Quality compounders | 34 | BEL.NS, TCS.NS, EICHERMOT.NS, BAJFINANCE.NS, HAL.NS |
-| GARP (growth at fair price) | 11 | ICICIBANK.NS, BAJFINANCE.NS, TECHM.NS, M&M.NS, CSCO |
-| Deep value | 21 | HINDALCO.NS, MU, COP, CVX, COALINDIA.NS |
-| Cheap and profitable | 22 | INFY.NS, JSWSTEEL.NS, WIPRO.NS, HEROMOTOCO.NS, MU |
-| Momentum breakout | 16 | AXISBANK.NS, TCS.NS, EICHERMOT.NS, ICICIBANK.NS, HCLTECH.NS |
-| Strong technicals | 27 | AXISBANK.NS, BEL.NS, INDUSINDBK.NS, TCS.NS, EICHERMOT.NS |
-| Oversold quality | 18 | COP, CVX, UNP, MSFT, XOM |
-| Relative strength leaders | 17 | AXISBANK.NS, TCS.NS, ICICIBANK.NS, HCLTECH.NS, HDFCBANK.NS |
-| Growth acceleration | 19 | AXISBANK.NS, BEL.NS, EICHERMOT.NS, BAJFINANCE.NS, HDFCBANK.NS |
-| Analyst upside | 38 | META, ANET, HINDALCO.NS, PLTR, AVGO |
-| Large-cap safety | 47 | AXISBANK.NS, TCS.NS, EICHERMOT.NS, ICICIBANK.NS, HCLTECH.NS |
+| Quality momentum | 26 | EICHERMOT.NS, HAL.NS, AXISBANK.NS, META, LT.NS |
+| Quality compounders | 33 | EICHERMOT.NS, BEL.NS, HAL.NS, META, BAJFINANCE.NS |
+| GARP (growth at fair price) | 13 | LT.NS, BAJFINANCE.NS, TECHM.NS, ICICIBANK.NS, M&M.NS |
+| Deep value | 22 | SBIN.NS, HINDALCO.NS, MU, CVX, COP |
+| Cheap and profitable | 24 | TCS.NS, HEROMOTOCO.NS, JSWSTEEL.NS, WIPRO.NS, MU |
+| Momentum breakout | 15 | EICHERMOT.NS, BEL.NS, HAL.NS, DIVISLAB.NS, AXISBANK.NS |
+| Strong technicals | 26 | EICHERMOT.NS, BEL.NS, HAL.NS, INDUSINDBK.NS, DIVISLAB.NS |
+| Oversold quality | 20 | CVX, COP, UNP, MSFT, XOM |
+| Relative strength leaders | 17 | HAL.NS, DIVISLAB.NS, AXISBANK.NS, HDFCBANK.NS, DLF.NS |
+| Growth acceleration | 20 | EICHERMOT.NS, BEL.NS, INDUSINDBK.NS, DIVISLAB.NS, AXISBANK.NS |
+| Analyst upside | 37 | META, ANET, HINDALCO.NS, AVGO, PLTR |
+| Large-cap safety | 44 | EICHERMOT.NS, HAL.NS, AXISBANK.NS, META, LT.NS |
