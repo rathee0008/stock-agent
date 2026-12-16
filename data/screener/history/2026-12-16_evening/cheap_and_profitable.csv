@@ -1,0 +1,23 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5292.00,-1.12,2.44,28.80,7,40,54,17.66,26.93,22.50,44.99,buy,14.84
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1326.40,1.83,7.91,25.90,24,36,0,11.35,31.93,20.70,52.73,buy,5.93
+IN,WIPRO.NS,WIPRO LTD,Technology,192.10,-1.08,13.00,23.50,41,19,-9,15.09,15.94,9.10,47.94,hold,-8.58
+US,MU,"Micron Technology, Inc.",Technology,739.65,-2.26,-20.17,19.80,-37,74,9,10.00,88.26,379.30,50.08,strong_buy,88.55
+US,VZ,Verizon Communications Inc.,Communication Services,48.54,1.27,-2.45,19.70,40,7,4,12.13,15.79,1.50,61.01,buy,2.65
+US,ACN,Accenture plc,Technology,233.94,-2.09,23.36,17.50,9,28,9,16.80,26.02,6.20,46.25,buy,5.31
+IN,COALINDIA.NS,COAL INDIA LTD,Energy,385.80,0.22,-7.98,15.30,-42,71,0,7.13,28.33,64.20,42.07,buy,17.80
+US,XOM,ExxonMobil Holdings Corporation,Energy,151.23,-0.86,-7.40,11.80,-23,48,-4,15.09,15.53,32.60,29.17,buy,21.96
+US,COP,ConocoPhillips,Energy,125.27,-2.41,-5.49,10.60,-36,56,0,12.97,17.66,29.30,30.08,buy,22.93
+US,INTU,Intuit Inc.,Technology,276.06,-0.52,-13.22,6.50,-45,50,14,15.54,25.64,12.10,37.90,buy,29.03
+US,CRM,"Salesforce, Inc.",Technology,164.50,-0.03,-34.34,2.30,-38,30,27,14.36,19.03,13.40,24.24,buy,51.42
+US,NVDA,NVIDIA Corporation,Technology,123.62,-3.07,-42.21,0.50,-77,68,4,12.81,117.36,103.20,31.08,buy,87.73
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,232.70,0.92,-9.46,-0.10,-58,41,30,8.28,48.20,-34.20,40.08,none,29.88
+US,NFLX,"Netflix, Inc.",Communication Services,59.41,-4.01,-22.25,-0.60,-43,38,-4,16.93,53.46,11.80,43.96,buy,40.88
+US,ADBE,Adobe Inc.,Technology,204.93,-1.42,-18.19,-0.70,-51,42,4,10.84,61.33,10.80,33.45,hold,12.44
+IN,INFY.NS,INFOSYS LIMITED,Technology,1131.50,-2.80,5.06,-2.90,-36,26,0,15.07,29.95,1.40,43.92,buy,5.51
+US,BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,151.40,-2.62,-11.67,-3.30,-32,20,4,15.89,,-1.30,47.52,buy,41.67
+US,JPM,JP Morgan Chase & Co.,Financial Services,294.09,-2.91,-15.71,-3.60,-39,28,-4,12.18,18.01,10.20,25.36,buy,26.80
+IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,297.75,-1.08,-0.30,-5.80,-37,17,9,8.05,16.17,42.10,47.04,buy,12.21
+US,GOOGL,Alphabet Inc.,Communication Services,266.59,-0.84,-22.25,-6.30,-68,42,14,13.71,44.29,24.70,35.98,strong_buy,47.17
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,778.32,-1.79,-17.02,-10.90,-63,30,4,11.13,17.71,23.30,34.89,buy,30.26
+US,QCOM,QUALCOMM Incorporated,Technology,148.35,-4.69,-19.74,-17.00,-69,24,0,11.49,52.81,-8.40,38.73,hold,24.99
