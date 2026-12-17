@@ -1,18 +1,18 @@
-# Screener results — 2026-12-17 morning (IST)
+# Screener results — 2026-12-17 evening (IST)
 
-Universe scored: 117 stocks. Not investment advice.
+Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 26 | MU, EICHERMOT.NS, AXISBANK.NS, META, M&M.NS |
-| Quality compounders | 31 | MU, EICHERMOT.NS, META, M&M.NS, ANET |
-| GARP (growth at fair price) | 13 | META, M&M.NS, ICICIBANK.NS, BAJFINANCE.NS, LT.NS |
-| Deep value | 23 | MU, AXISBANK.NS, SBIN.NS, HINDALCO.NS, COALINDIA.NS |
-| Cheap and profitable | 23 | MU, TCS.NS, HEROMOTOCO.NS, JSWSTEEL.NS, COALINDIA.NS |
-| Momentum breakout | 14 | EICHERMOT.NS, AXISBANK.NS, DIVISLAB.NS, M&M.NS, BEL.NS |
-| Strong technicals | 25 | MU, EICHERMOT.NS, AXISBANK.NS, INDUSINDBK.NS, META |
-| Oversold quality | 17 | BLK, CVX, COP, MSFT, XOM |
-| Relative strength leaders | 16 | AXISBANK.NS, DIVISLAB.NS, ICICIBANK.NS, HDFCBANK.NS, HAL.NS |
-| Growth acceleration | 23 | EICHERMOT.NS, AXISBANK.NS, INDUSINDBK.NS, META, DIVISLAB.NS |
-| Analyst upside | 37 | MU, META, PLTR, ANET, HINDALCO.NS |
-| Large-cap safety | 45 | MU, EICHERMOT.NS, AXISBANK.NS, META, M&M.NS |
+| Quality momentum | 29 | AXISBANK.NS, MU, META, HAL.NS, IBM |
+| Quality compounders | 32 | MU, META, HAL.NS, ANET, M&M.NS |
+| GARP (growth at fair price) | 14 | M&M.NS, ICICIBANK.NS, BAJFINANCE.NS, LT.NS, TECHM.NS |
+| Deep value | 23 | AXISBANK.NS, MU, SBIN.NS, HINDALCO.NS, COALINDIA.NS |
+| Cheap and profitable | 24 | MU, TCS.NS, HEROMOTOCO.NS, JSWSTEEL.NS, COALINDIA.NS |
+| Momentum breakout | 14 | AXISBANK.NS, HAL.NS, DIVISLAB.NS, IBM, M&M.NS |
+| Strong technicals | 23 | AXISBANK.NS, MU, META, HAL.NS, INDUSINDBK.NS |
+| Oversold quality | 12 | COP, ACN, CVX, SHRIRAMFIN.NS, XOM |
+| Relative strength leaders | 16 | AXISBANK.NS, HAL.NS, DIVISLAB.NS, IBM, SHOP |
+| Growth acceleration | 23 | AXISBANK.NS, INDUSINDBK.NS, DIVISLAB.NS, ANET, M&M.NS |
+| Analyst upside | 33 | MU, AVGO, HINDALCO.NS, COP, AMZN |
+| Large-cap safety | 50 | AXISBANK.NS, MU, META, HAL.NS, IBM |
