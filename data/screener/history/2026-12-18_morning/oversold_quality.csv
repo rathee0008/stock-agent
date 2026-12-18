@@ -1,0 +1,13 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,COP,ConocoPhillips,Energy,127.07,2.86,-0.36,23.10,-5,56,0,13.39,17.66,29.30,37.58,buy,21.44
+US,ACN,Accenture plc,Technology,213.98,-3.13,14.98,15.40,-7,34,18,16.21,26.02,6.20,36.23,buy,15.36
+US,CVX,Chevron Corporation,Energy,196.74,2.04,-3.40,14.10,-40,59,22,14.44,13.85,34.80,34.73,buy,22.76
+US,UNP,Union Pacific Corporation,Industrials,278.78,1.10,3.39,13.70,-6,30,18,21.75,38.75,15.30,35.75,buy,19.37
+IN,SHRIRAMFIN.NS,SHRIRAM FINANCE LIMITED,Financial Services,868.40,-0.37,-12.72,9.60,-51,56,31,14.47,14.75,37.90,34.03,strong_buy,29.79
+US,MSFT,Microsoft Corporation,Technology,439.20,4.00,-12.44,8.20,-42,54,4,22.92,34.22,18.80,37.10,strong_buy,44.51
+US,XOM,ExxonMobil Holdings Corporation,Energy,150.13,2.20,-5.16,8.10,-42,48,22,15.45,15.53,32.60,33.41,buy,22.13
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,228.92,1.13,-11.08,0.20,-57,41,30,8.15,48.20,-34.20,37.81,none,32.02
+US,CRM,"Salesforce, Inc.",Technology,159.24,1.58,-32.65,-0.40,-36,30,4,14.19,19.03,13.40,24.57,buy,54.16
+US,ADBE,Adobe Inc.,Technology,202.45,0.58,-18.86,-0.60,-49,42,0,11.08,61.33,10.80,34.71,hold,14.60
+IN,IRCTC.NS,INDIAN RAIL TOUR CORP LTD,Consumer Cyclical,432.70,-0.87,-5.32,-5.40,-53,38,-9,26.34,28.82,16.30,36.42,none,50.91
+US,JPM,JP Morgan Chase & Co.,Financial Services,300.90,3.04,-14.53,-6.40,-49,28,4,12.62,18.01,10.20,37.15,buy,23.57
