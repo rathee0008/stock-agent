@@ -1,18 +1,18 @@
-# Screener results — 2026-12-22 evening (IST)
+# Screener results — 2026-12-22 morning (IST)
 
-Universe scored: 117 stocks. Not investment advice.
+Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 33 | HAL.NS, AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS |
-| Quality compounders | 31 | HAL.NS, META, EICHERMOT.NS, HEROMOTOCO.NS, AVGO |
-| GARP (growth at fair price) | 13 | HEROMOTOCO.NS, M&M.NS, TECHM.NS, ICICIBANK.NS, LT.NS |
-| Deep value | 23 | AXISBANK.NS, SBIN.NS, CVX, COP, HINDALCO.NS |
-| Cheap and profitable | 24 | HEROMOTOCO.NS, TCS.NS, COP, JSWSTEEL.NS, MU |
-| Momentum breakout | 18 | HAL.NS, EICHERMOT.NS, DIVISLAB.NS, PLTR, AVGO |
-| Strong technicals | 26 | INDUSINDBK.NS, HAL.NS, AXISBANK.NS, META, EICHERMOT.NS |
-| Oversold quality | 2 | ADBE, CRM |
-| Relative strength leaders | 19 | HAL.NS, DIVISLAB.NS, IBM, HDFCBANK.NS, TECHM.NS |
-| Growth acceleration | 23 | INDUSINDBK.NS, AXISBANK.NS, EICHERMOT.NS, HEROMOTOCO.NS, DIVISLAB.NS |
-| Analyst upside | 26 | AVGO, AMZN, MSFT, MU, AMD |
-| Large-cap safety | 54 | HAL.NS, AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS |
+| Quality momentum | 30 | META, AXISBANK.NS, EICHERMOT.NS, SBIN.NS, IBM |
+| Quality compounders | 33 | META, EICHERMOT.NS, BEL.NS, HAL.NS, M&M.NS |
+| GARP (growth at fair price) | 13 | M&M.NS, ICICIBANK.NS, TECHM.NS, LT.NS, BAJFINANCE.NS |
+| Deep value | 21 | AXISBANK.NS, SBIN.NS, CVX, COP, HINDALCO.NS |
+| Cheap and profitable | 23 | TCS.NS, HEROMOTOCO.NS, COP, JSWSTEEL.NS, MU |
+| Momentum breakout | 17 | EICHERMOT.NS, DIVISLAB.NS, IBM, HAL.NS, M&M.NS |
+| Strong technicals | 25 | META, INDUSINDBK.NS, AXISBANK.NS, EICHERMOT.NS, DIVISLAB.NS |
+| Oversold quality | 8 | SHRIRAMFIN.NS, ADANIPORTS.NS, ONGC.NS, POLYCAB.NS, ADBE |
+| Relative strength leaders | 17 | DIVISLAB.NS, IBM, HAL.NS, SHOP, HDFCBANK.NS |
+| Growth acceleration | 22 | INDUSINDBK.NS, AXISBANK.NS, EICHERMOT.NS, DIVISLAB.NS, BEL.NS |
+| Analyst upside | 28 | AVGO, MSFT, AMZN, HINDALCO.NS, MU |
+| Large-cap safety | 53 | META, AXISBANK.NS, EICHERMOT.NS, SBIN.NS, IBM |

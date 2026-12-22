@@ -1,0 +1,18 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,12897.00,2.36,37.05,41.20,52,32,39,101.72,20.13,35.40,68.80,buy,-12.02
+US,IBM,International Business Machines,Technology,281.44,1.76,20.91,40.50,66,28,9,24.01,34.77,4.70,64.77,buy,-1.81
+IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5741.00,-0.37,18.96,39.90,49,38,22,39.07,23.64,14.90,74.06,buy,1.25
+US,SHOP,Shopify Inc.,Technology,173.65,4.79,22.00,37.10,57,26,18,106.53,16.83,31.60,66.91,buy,2.34
+IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,865.15,-0.38,16.99,36.70,50,36,4,18.91,11.00,80.80,59.65,strong_buy,12.46
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1620.00,-0.27,20.45,36.30,35,50,0,20.18,16.49,15.80,50.91,strong_buy,10.90
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,945.90,-0.69,21.39,34.30,43,30,22,30.38,19.19,15.60,55.28,buy,-1.39
+IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,515.25,-1.29,24.22,33.30,41,30,22,23.87,11.83,20.70,55.94,strong_buy,-0.73
+US,DIS,Walt Disney Company (The),Communication Services,130.73,1.25,26.36,33.10,44,30,14,23.22,9.13,15.50,60.93,buy,5.89
+IN,DLF.NS,DLF LIMITED,Real Estate,784.00,-0.90,18.74,31.20,35,8,90,42.52,10.31,-23.30,51.08,strong_buy,4.53
+US,V,Visa Inc.,Financial Services,432.70,1.05,19.69,30.50,48,22,9,34.76,63.51,13.20,57.56,strong_buy,6.44
+US,CSCO,"Cisco Systems, Inc.",Technology,131.50,0.40,23.56,29.90,47,22,9,34.97,30.38,24.40,76.39,buy,-1.87
+US,AMGN,Amgen Inc.,Healthcare,470.13,-1.14,15.77,27.60,35,24,18,27.25,78.35,8.50,51.83,hold,-5.19
+IN,PERSISTENT.NS,PERSISTENT SYSTEMS LTD,Technology,6285.00,-0.71,15.34,26.10,34,16,35,54.98,22.92,30.30,52.49,hold,-6.51
+US,MA,Mastercard Incorporated,Financial Services,658.99,0.64,17.69,23.60,36,16,14,34.48,231.37,14.00,53.54,strong_buy,11.50
+US,PG,Procter & Gamble Company (The),Consumer Defensive,173.06,-0.70,17.42,20.60,34,10,18,25.71,29.61,4.00,54.82,buy,4.81
+US,PANW,"Palo Alto Networks, Inc.",Technology,493.26,1.19,25.42,20.00,50,-3,9,865.37,2.44,39.20,70.92,buy,-11.57
