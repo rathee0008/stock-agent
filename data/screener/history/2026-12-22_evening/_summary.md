@@ -1,18 +1,18 @@
 # Screener results — 2026-12-22 evening (IST)
 
-Universe scored: 117 stocks. Not investment advice.
+Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 33 | HAL.NS, AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS |
-| Quality compounders | 31 | HAL.NS, META, EICHERMOT.NS, HEROMOTOCO.NS, AVGO |
-| GARP (growth at fair price) | 13 | HEROMOTOCO.NS, M&M.NS, TECHM.NS, ICICIBANK.NS, LT.NS |
-| Deep value | 23 | AXISBANK.NS, SBIN.NS, CVX, COP, HINDALCO.NS |
-| Cheap and profitable | 24 | HEROMOTOCO.NS, TCS.NS, COP, JSWSTEEL.NS, MU |
-| Momentum breakout | 18 | HAL.NS, EICHERMOT.NS, DIVISLAB.NS, PLTR, AVGO |
-| Strong technicals | 26 | INDUSINDBK.NS, HAL.NS, AXISBANK.NS, META, EICHERMOT.NS |
-| Oversold quality | 2 | ADBE, CRM |
-| Relative strength leaders | 19 | HAL.NS, DIVISLAB.NS, IBM, HDFCBANK.NS, TECHM.NS |
-| Growth acceleration | 23 | INDUSINDBK.NS, AXISBANK.NS, EICHERMOT.NS, HEROMOTOCO.NS, DIVISLAB.NS |
-| Analyst upside | 26 | AVGO, AMZN, MSFT, MU, AMD |
-| Large-cap safety | 54 | HAL.NS, AXISBANK.NS, META, EICHERMOT.NS, HEROMOTOCO.NS |
+| Quality momentum | 32 | META, AXISBANK.NS, IBM, AVGO, M&M.NS |
+| Quality compounders | 33 | META, BEL.NS, AVGO, M&M.NS, HAL.NS |
+| GARP (growth at fair price) | 12 | M&M.NS, TECHM.NS, COP, ICICIBANK.NS, LT.NS |
+| Deep value | 22 | AXISBANK.NS, COP, SBIN.NS, HINDALCO.NS, COALINDIA.NS |
+| Cheap and profitable | 22 | TCS.NS, COP, XOM, HEROMOTOCO.NS, JSWSTEEL.NS |
+| Momentum breakout | 16 | DIVISLAB.NS, IBM, AVGO, M&M.NS, HAL.NS |
+| Strong technicals | 27 | INDUSINDBK.NS, META, DIVISLAB.NS, IBM, BEL.NS |
+| Oversold quality | 6 | SHRIRAMFIN.NS, ADANIPORTS.NS, ADBE, VEDL.NS, CRM |
+| Relative strength leaders | 20 | DIVISLAB.NS, IBM, HAL.NS, SHOP, TECHM.NS |
+| Growth acceleration | 24 | INDUSINDBK.NS, AXISBANK.NS, DIVISLAB.NS, BEL.NS, PLTR |
+| Analyst upside | 28 | AVGO, MSFT, AMZN, HINDALCO.NS, BLK |
+| Large-cap safety | 54 | META, AXISBANK.NS, IBM, M&M.NS, EICHERMOT.NS |
