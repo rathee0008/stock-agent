@@ -1,0 +1,5 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,POLYCAB.NS,POLYCAB INDIA LIMITED,Industrials,7145.00,-1.59,-14.43,2.50,-51,36,45,33.90,26.77,52.80,34.66,strong_buy,37.03
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,222.80,-0.15,-15.29,-1.20,-58,41,22,7.81,48.20,-34.20,33.90,none,35.65
+US,CRM,"Salesforce, Inc.",Technology,153.71,-1.05,-35.47,-2.90,-43,30,4,13.70,19.03,13.40,22.04,buy,59.34
+IN,IRCTC.NS,INDIAN RAIL TOUR CORP LTD,Consumer Cyclical,430.25,0.28,-8.39,-6.20,-55,38,-9,26.43,28.82,16.30,35.80,none,51.77
