@@ -1,0 +1,23 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+US,COP,ConocoPhillips,Energy,135.37,0.10,6.34,34.60,18,56,14,13.96,17.66,29.30,52.99,buy,13.99
+US,XOM,ExxonMobil Holdings Corporation,Energy,159.18,0.32,-0.88,29.00,15,48,9,16.10,15.53,32.60,50.33,buy,15.32
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1303.80,-0.26,0.46,26.10,25,36,0,11.16,31.93,20.70,46.93,buy,7.77
+IN,TCS.NS,TATA CONSULTANCY SERV LT,Technology,2468.20,-1.27,18.12,24.00,16,36,9,17.30,45.57,11.20,43.63,buy,-1.35
+US,VZ,Verizon Communications Inc.,Communication Services,50.86,0.89,8.03,17.10,33,7,4,12.91,15.79,1.50,71.24,buy,-1.07
+IN,COALINDIA.NS,COAL INDIA LTD,Energy,382.10,-0.08,-10.00,16.20,-41,71,6,7.06,28.33,64.20,40.08,buy,18.94
+US,MU,"Micron Technology, Inc.",Technology,771.03,-0.37,-28.76,15.30,-45,74,0,6.95,104.48,366.30,51.11,strong_buy,66.97
+US,INTU,Intuit Inc.,Technology,279.00,0.35,1.16,13.20,-23,50,0,15.88,25.64,12.10,43.51,buy,27.42
+US,ACN,Accenture plc,Technology,223.89,0.06,27.13,10.50,7,14,9,15.90,26.72,3.70,44.12,buy,9.32
+IN,HEROMOTOCO.NS,HERO MOTOCORP LIMITED,Consumer Cyclical,5210.00,-0.76,-3.41,9.50,-42,40,54,17.39,26.93,22.50,42.17,buy,16.90
+US,ADBE,Adobe Inc.,Technology,205.06,-0.40,-12.91,7.90,-33,42,14,11.22,61.33,10.80,39.09,hold,13.33
+US,GOOGL,Alphabet Inc.,Communication Services,289.42,-0.17,-15.85,7.00,-32,42,4,14.97,44.29,24.70,53.63,strong_buy,35.36
+IN,INFY.NS,INFOSYS LIMITED,Technology,1080.00,-2.35,5.83,5.20,-25,34,0,14.38,29.95,1.40,37.75,buy,10.54
+US,NVDA,NVIDIA Corporation,Technology,140.81,4.36,-37.44,4.50,-53,60,-9,15.12,117.36,103.20,46.68,buy,65.75
+US,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,815.61,0.51,-12.81,2.00,-32,30,9,11.73,17.71,23.30,46.91,buy,23.90
+IN,WIPRO.NS,WIPRO LTD,Technology,181.79,-2.82,10.24,1.30,-24,27,-9,14.28,15.94,9.10,36.86,hold,-3.40
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,222.20,-0.27,-18.01,-0.10,-58,41,30,7.65,48.20,-34.20,33.42,none,36.01
+US,JPM,JP Morgan Chase & Co.,Financial Services,308.99,0.48,-9.93,-1.50,-40,28,14,12.96,18.01,10.20,45.90,buy,19.73
+US,CRM,"Salesforce, Inc.",Technology,153.80,-0.58,-34.28,-2.30,-43,30,9,13.71,19.03,13.40,22.05,buy,59.25
+US,BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,151.22,-1.05,-7.76,-2.40,-27,20,-4,16.40,,-1.30,48.87,buy,41.14
+US,QCOM,QUALCOMM Incorporated,Technology,164.19,1.48,-18.71,-6.70,-45,24,4,12.93,52.81,-8.40,50.72,hold,15.03
+IN,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,292.35,-0.41,-7.41,-9.60,-45,17,4,7.91,16.17,42.10,42.08,buy,14.70
