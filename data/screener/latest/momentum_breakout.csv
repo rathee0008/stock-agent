@@ -1,16 +1,16 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5678.00,-0.86,17.41,46.40,62,38,30,39.61,23.64,14.90,68.56,buy,2.78
-US,ANET,"Arista Networks, Inc.",Technology,234.54,1.17,14.45,44.40,62,32,36,61.08,33.52,58.50,69.44,strong_buy,6.44
+IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5678.00,-0.86,17.41,45.30,62,38,22,39.95,23.64,14.90,68.56,buy,2.78
 US,AVGO,Broadcom Inc.,Technology,398.38,-0.32,13.96,43.70,52,46,14,42.79,46.92,96.70,66.31,strong_buy,26.03
-US,PLTR,Palantir Technologies Inc.,Technology,208.16,0.16,11.03,42.50,60,38,9,136.95,40.91,95.90,68.74,buy,8.02
+US,ANET,"Arista Networks, Inc.",Technology,234.54,1.17,14.45,43.70,62,32,31,62.88,33.52,58.50,69.44,strong_buy,6.44
+US,PLTR,Palantir Technologies Inc.,Technology,208.16,0.16,11.03,41.90,60,38,4,139.70,40.91,95.90,68.74,buy,8.02
 IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,12929.00,0.33,34.34,40.50,50,32,39,102.02,20.13,35.40,68.63,buy,-12.24
 US,IBM,International Business Machines,Technology,284.53,1.59,28.94,39.90,67,28,4,24.28,34.77,4.70,66.02,buy,-2.87
 IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8335.00,-0.82,11.58,38.90,46,34,34,38.33,24.89,20.30,60.00,buy,3.50
 IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,859.80,-0.60,16.62,36.30,49,36,4,18.79,11.00,80.80,56.36,strong_buy,13.16
-US,CSCO,"Cisco Systems, Inc.",Technology,133.23,1.63,24.82,34.50,50,22,31,35.43,30.38,24.40,76.47,buy,-3.14
 US,MA,Mastercard Incorporated,Financial Services,685.49,1.80,20.63,34.20,66,16,4,35.87,231.37,14.00,65.22,strong_buy,7.19
-US,DIS,Walt Disney Company (The),Communication Services,136.27,0.99,29.06,34.10,45,30,18,24.20,9.13,15.50,69.98,buy,2.66
 IN,SUNPHARMA.NS,SUN PHARMACEUTICAL IND L,Healthcare,2130.50,-1.09,14.24,34.00,65,12,18,46.62,13.10,11.90,69.66,buy,-0.54
-US,V,Visa Inc.,Financial Services,447.41,1.51,21.66,33.10,55,22,9,36.32,63.51,13.20,66.59,strong_buy,3.41
-US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,274.21,0.35,11.40,33.00,51,28,0,22.17,27.42,12.10,63.69,strong_buy,19.33
-US,SHOP,Shopify Inc.,Technology,179.99,0.85,24.98,31.00,50,26,-4,110.42,16.83,31.60,70.42,buy,-1.26
+US,CSCO,"Cisco Systems, Inc.",Technology,133.23,1.63,24.82,33.80,50,22,27,35.43,30.38,24.40,76.47,buy,-3.14
+US,DIS,Walt Disney Company (The),Communication Services,136.27,0.99,29.06,33.40,45,30,14,24.20,9.13,15.50,69.98,buy,2.66
+US,V,Visa Inc.,Financial Services,447.41,1.51,21.66,33.10,55,22,9,35.94,63.51,13.20,66.59,strong_buy,3.41
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,274.21,0.35,11.40,32.40,51,28,-4,22.17,27.42,12.10,63.69,strong_buy,19.33
+US,SHOP,Shopify Inc.,Technology,179.99,0.85,24.98,31.70,50,26,0,110.42,16.83,31.60,70.42,buy,-1.73
