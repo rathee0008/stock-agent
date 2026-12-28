@@ -1,0 +1,11 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3442.00,-1.79,13.41,37.80,42,36,31,20.17,20.07,25.60,53.37,strong_buy,16.17
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1630.00,-0.13,21.64,36.50,35,50,0,20.21,16.49,15.80,52.79,strong_buy,10.22
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1075.00,-1.10,3.05,34.90,26,34,60,31.33,19.03,26.70,49.61,buy,10.57
+US,COP,ConocoPhillips,Energy,137.63,1.02,9.72,34.40,25,56,-4,14.50,17.66,29.30,56.77,buy,12.12
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,274.04,-0.06,11.10,32.50,52,28,-4,22.15,27.42,12.10,63.48,strong_buy,19.40
+US,XOM,ExxonMobil Holdings Corporation,Energy,161.40,0.77,0.03,28.90,16,48,4,16.60,15.53,32.60,54.06,buy,13.73
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1309.40,0.17,0.89,26.20,25,36,0,11.26,31.93,20.70,48.56,buy,7.31
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4220.00,-1.53,7.38,24.50,32,20,18,32.51,17.88,16.90,54.73,strong_buy,7.89
+US,UNP,Union Pacific Corporation,Industrials,292.92,0.97,6.85,20.50,14,30,9,22.85,38.75,15.30,53.89,buy,13.60
+US,INTU,Intuit Inc.,Technology,279.92,-1.58,4.44,12.60,-23,50,-4,15.93,25.64,12.10,44.98,buy,27.00
