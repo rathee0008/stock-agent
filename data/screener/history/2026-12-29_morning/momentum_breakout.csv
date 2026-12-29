@@ -1,0 +1,18 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8400.00,-0.47,14.13,42.40,55,34,34,38.63,24.89,20.30,61.61,buy,2.70
+US,PLTR,Palantir Technologies Inc.,Technology,206.82,-0.64,10.62,42.00,60,38,4,136.07,40.91,95.90,67.17,buy,8.72
+US,AVGO,Broadcom Inc.,Technology,404.12,1.44,13.80,41.20,53,46,-4,43.41,46.92,96.70,67.71,strong_buy,24.24
+US,ANET,"Arista Networks, Inc.",Technology,234.69,0.06,15.69,40.50,62,32,9,61.12,33.52,58.50,69.50,strong_buy,6.37
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1642.10,-0.24,23.76,39.20,42,50,0,20.17,16.49,15.80,55.01,strong_buy,9.40
+US,IBM,International Business Machines,Technology,281.79,-0.96,28.09,37.80,65,28,-4,24.04,34.77,4.70,63.04,buy,-1.93
+US,V,Visa Inc.,Financial Services,447.08,-0.07,22.19,36.60,60,22,18,36.29,63.51,13.20,66.23,strong_buy,3.48
+IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,13253.00,2.31,37.77,35.90,39,32,39,104.58,20.13,35.40,73.56,buy,-14.39
+US,COP,ConocoPhillips,Energy,137.63,1.02,9.72,35.80,25,56,4,14.50,17.66,29.30,56.77,buy,12.12
+US,SHOP,Shopify Inc.,Technology,175.07,-2.73,18.08,35.70,58,26,4,107.40,16.83,31.60,64.23,buy,1.51
+US,DIS,Walt Disney Company (The),Communication Services,135.30,-0.71,28.36,34.70,50,30,9,23.86,9.13,15.50,66.84,buy,3.40
+IN,ABB.NS,ABB INDIA LIMITED,Industrials,7633.00,1.10,8.23,34.70,53,0,90,101.96,,12.90,65.87,hold,-4.17
+IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3264.00,1.65,22.28,34.20,34,34,0,92.54,27.06,21.90,55.36,none,5.14
+US,MA,Mastercard Incorporated,Financial Services,682.01,-0.51,21.01,34.10,59,16,22,35.69,231.37,14.00,62.83,strong_buy,7.74
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,274.04,-0.06,11.10,33.20,52,28,0,22.14,27.42,12.10,63.48,strong_buy,19.40
+IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,516.00,-0.15,27.72,33.00,42,30,18,23.91,11.83,20.70,55.94,strong_buy,-0.87
+IN,SUNPHARMA.NS,SUN PHARMACEUTICAL IND L,Healthcare,2167.50,0.86,17.02,31.20,58,12,18,47.43,13.10,11.90,72.76,buy,-2.24

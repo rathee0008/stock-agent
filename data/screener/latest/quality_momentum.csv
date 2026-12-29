@@ -1,32 +1,33 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5678.00,-0.86,17.41,46.40,62,38,30,39.38,23.64,14.90,68.56,buy,2.78
-US,META,"Meta Platforms, Inc.",Communication Services,729.11,-1.06,-1.31,44.70,52,52,4,24.88,32.26,26.10,65.64,strong_buy,15.33
-IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1393.30,-0.56,12.07,42.70,38,58,9,14.55,13.88,21.10,49.01,strong_buy,15.47
+IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1394.90,0.06,14.11,44.40,41,58,14,14.56,13.88,21.10,49.44,strong_buy,15.34
+US,META,"Meta Platforms, Inc.",Communication Services,729.11,-1.06,-1.31,43.40,52,52,-4,24.88,32.26,26.10,65.64,strong_buy,15.33
+IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8400.00,-0.47,14.13,42.40,55,34,34,38.63,24.89,20.30,61.61,buy,2.70
 US,AVGO,Broadcom Inc.,Technology,404.12,1.44,13.80,41.20,53,46,-4,43.41,46.92,96.70,67.71,strong_buy,24.24
-IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8335.00,-0.82,11.58,38.90,46,34,34,38.81,24.89,20.30,60.00,buy,3.50
-IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3442.00,-1.79,13.41,37.80,42,36,31,20.17,20.07,25.60,53.37,strong_buy,16.17
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1642.10,-0.24,23.76,39.20,42,50,0,20.17,16.49,15.80,55.01,strong_buy,9.40
 US,IBM,International Business Machines,Technology,281.79,-0.96,28.09,37.80,65,28,-4,24.04,34.77,4.70,63.04,buy,-1.93
-IN,SBIN.NS,STATE BANK OF INDIA,Financial Services,1092.00,0.02,9.85,36.70,38,46,4,11.25,14.67,7.80,48.40,strong_buy,13.25
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3457.20,0.15,13.91,37.80,42,36,31,20.20,20.07,25.60,54.87,strong_buy,15.66
 US,V,Visa Inc.,Financial Services,447.08,-0.07,22.19,36.60,60,22,18,36.29,63.51,13.20,66.23,strong_buy,3.48
-IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1630.00,-0.13,21.64,36.50,35,50,0,20.21,16.49,15.80,52.79,strong_buy,10.22
-IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1075.00,-1.10,3.05,34.90,26,34,60,31.33,19.03,26.70,49.61,buy,10.57
-US,COP,ConocoPhillips,Energy,137.63,1.02,9.72,34.40,25,56,-4,14.50,17.66,29.30,56.77,buy,12.12
+IN,SBIN.NS,STATE BANK OF INDIA,Financial Services,1085.10,-1.52,10.39,36.50,38,46,4,11.08,14.67,7.80,46.63,strong_buy,13.97
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1090.30,0.06,9.37,36.20,30,34,60,31.35,19.03,26.70,53.26,buy,9.02
+US,COP,ConocoPhillips,Energy,137.63,1.02,9.72,35.80,25,56,4,14.50,17.66,29.30,56.77,buy,12.12
 US,MA,Mastercard Incorporated,Financial Services,682.01,-0.51,21.01,34.10,59,16,22,35.69,231.37,14.00,62.83,strong_buy,7.74
-US,CVX,Chevron Corporation,Energy,213.21,1.66,4.32,33.30,22,51,9,15.65,13.85,34.80,57.59,buy,13.28
-US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,274.04,-0.06,11.10,32.50,52,28,-4,22.15,27.42,12.10,63.48,strong_buy,19.40
+US,CVX,Chevron Corporation,Energy,213.21,1.66,4.32,34.00,22,51,14,15.65,13.85,34.80,57.59,buy,13.28
+IN,HAL.NS,HINDUSTAN AERONAUTICS LTD,Industrials,5452.00,-3.42,13.58,33.30,29,38,30,38.03,23.64,14.90,52.41,buy,7.04
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,274.04,-0.06,11.10,33.20,52,28,0,22.14,27.42,12.10,63.48,strong_buy,19.40
 US,TXN,Texas Instruments Incorporated,Technology,295.19,0.51,4.79,31.20,40,32,4,38.29,39.72,27.70,54.46,buy,15.71
-IN,CHOLAFIN.NS,CHOLAMANDALAM IN & FIN CO,Financial Services,1743.10,0.52,-1.74,29.50,20,48,0,24.02,20.58,32.00,47.02,strong_buy,11.08
-US,XOM,ExxonMobil Holdings Corporation,Energy,161.40,0.77,0.03,28.90,16,48,4,16.60,15.53,32.60,54.06,buy,13.73
+IN,CHOLAFIN.NS,CHOLAMANDALAM IN & FIN CO,Financial Services,1747.40,-0.32,5.09,30.10,21,48,0,23.94,20.58,32.00,48.04,strong_buy,10.80
+US,XOM,ExxonMobil Holdings Corporation,Energy,161.40,0.77,0.03,28.90,16,48,4,16.73,15.53,32.60,54.06,buy,13.73
 US,MSFT,Microsoft Corporation,Technology,463.73,-0.62,-8.89,28.10,11,54,-4,24.20,34.22,18.80,48.38,strong_buy,37.00
-IN,HINDALCO.NS,HINDALCO  INDUSTRIES  LTD,Basic Materials,919.55,0.20,-8.39,26.80,-1,50,31,10.64,13.03,38.80,49.72,buy,20.75
-IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1309.40,0.17,0.89,26.20,25,36,0,11.26,31.93,20.70,48.56,buy,7.31
-US,PG,Procter & Gamble Company (The),Consumer Defensive,175.34,-0.65,18.22,26.00,45,10,22,26.41,29.61,4.00,59.00,buy,3.45
-IN,ITC.NS,ITC LTD,Consumer Defensive,296.50,-2.44,9.75,26.00,37,16,0,19.89,26.79,3.90,48.08,buy,7.90
+US,PG,Procter & Gamble Company (The),Consumer Defensive,175.35,-0.65,18.22,26.70,45,10,27,26.41,29.61,4.00,59.04,buy,3.49
+IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4187.00,-0.78,8.02,26.60,37,20,18,32.25,17.88,16.90,50.91,strong_buy,8.74
+IN,JSWSTEEL.NS,JSW STEEL LIMITED,Basic Materials,1318.90,0.69,3.28,26.40,26,36,0,11.34,31.93,20.70,51.68,buy,6.53
+IN,ITC.NS,ITC LTD,Consumer Defensive,298.05,0.29,10.80,26.30,38,16,0,19.95,26.79,3.90,50.02,buy,7.33
 US,SPGI,S&P Global Inc.,Financial Services,470.60,0.10,19.91,25.80,52,14,-9,28.11,17.88,6.80,57.52,strong_buy,13.28
-US,AMGN,Amgen Inc.,Healthcare,474.83,-0.34,12.08,24.60,33,24,4,27.53,78.35,8.50,54.47,hold,-6.13
-IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4220.00,-1.53,7.38,24.50,32,20,18,32.51,17.88,16.90,54.73,strong_buy,7.89
-US,MCD,McDonald's Corporation,Consumer Cyclical,287.81,0.27,23.01,23.00,38,10,22,22.77,,1.10,62.73,buy,3.78
-US,UNP,Union Pacific Corporation,Industrials,292.92,0.97,6.85,20.50,14,30,9,22.85,38.75,15.30,53.89,buy,13.60
+US,AMGN,Amgen Inc.,Healthcare,474.83,-0.34,12.08,24.60,33,24,4,27.43,78.35,8.50,54.47,hold,-6.13
+IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,905.30,0.12,16.96,24.40,10,38,22,29.24,19.19,15.60,45.83,buy,1.07
+US,MCD,McDonald's Corporation,Consumer Cyclical,287.81,0.27,23.01,24.40,38,10,31,22.77,,1.10,62.73,buy,3.78
+US,UNP,Union Pacific Corporation,Industrials,292.92,0.97,6.85,20.50,14,30,9,23.06,38.75,15.30,53.89,buy,13.60
 US,NFLX,"Netflix, Inc.",Communication Services,64.60,-1.51,-8.11,17.80,4,38,-4,18.67,53.46,11.80,59.84,buy,28.86
-US,MU,"Micron Technology, Inc.",Technology,746.26,-1.83,-29.93,15.80,-42,74,-4,6.73,104.48,366.30,48.40,strong_buy,72.51
-US,LLY,Eli Lilly and Company,Healthcare,1346.15,-0.27,13.63,15.10,5,28,4,43.69,86.02,38.60,47.20,buy,13.76
+US,MU,"Micron Technology, Inc.",Technology,746.26,-1.83,-29.93,17.20,-42,74,4,6.73,104.48,366.30,48.40,strong_buy,72.51
+IN,BAJAJ-AUTO.NS,BAJAJ AUTO LIMITED,Consumer Cyclical,10437.00,0.94,-7.48,15.10,-22,46,22,22.26,35.56,57.40,49.97,buy,15.62
+US,LLY,Eli Lilly and Company,Healthcare,1346.24,-0.26,13.64,15.10,5,28,4,43.69,86.02,38.60,47.23,buy,13.76

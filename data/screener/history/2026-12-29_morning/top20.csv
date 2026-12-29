@@ -1,0 +1,21 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1394.90,0.06,14.11,44.40,41,58,14,14.56,13.88,21.10,49.44,strong_buy,15.34
+US,META,"Meta Platforms, Inc.",Communication Services,729.11,-1.06,-1.31,43.40,52,52,-4,24.88,32.26,26.10,65.64,strong_buy,15.33
+IN,INDUSINDBK.NS,INDUSIND BANK LIMITED,Financial Services,988.00,-2.18,8.31,42.60,40,29,90,24.94,4.51,63.10,54.90,hold,1.66
+IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8400.00,-0.47,14.13,42.40,55,34,34,38.63,24.89,20.30,61.61,buy,2.70
+US,PLTR,Palantir Technologies Inc.,Technology,206.82,-0.64,10.62,42.00,60,38,4,136.07,40.91,95.90,67.17,buy,8.72
+US,AVGO,Broadcom Inc.,Technology,404.12,1.44,13.80,41.20,53,46,-4,43.41,46.92,96.70,67.71,strong_buy,24.24
+US,ANET,"Arista Networks, Inc.",Technology,234.69,0.06,15.69,40.50,62,32,9,61.12,33.52,58.50,69.50,strong_buy,6.37
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1642.10,-0.24,23.76,39.20,42,50,0,20.17,16.49,15.80,55.01,strong_buy,9.40
+IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3457.20,0.15,13.91,37.80,42,36,31,20.20,20.07,25.60,54.87,strong_buy,15.66
+US,IBM,International Business Machines,Technology,281.79,-0.96,28.09,37.80,65,28,-4,24.04,34.77,4.70,63.04,buy,-1.93
+US,V,Visa Inc.,Financial Services,447.08,-0.07,22.19,36.60,60,22,18,36.29,63.51,13.20,66.23,strong_buy,3.48
+IN,SBIN.NS,STATE BANK OF INDIA,Financial Services,1085.10,-1.52,10.39,36.50,38,46,4,11.08,14.67,7.80,46.63,strong_buy,13.97
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1090.30,0.06,9.37,36.20,30,34,60,31.35,19.03,26.70,53.26,buy,9.02
+IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,13253.00,2.31,37.77,35.90,39,32,39,104.58,20.13,35.40,73.56,buy,-14.39
+US,COP,ConocoPhillips,Energy,137.63,1.02,9.72,35.80,25,56,4,14.50,17.66,29.30,56.77,buy,12.12
+US,SHOP,Shopify Inc.,Technology,175.07,-2.73,18.08,35.70,58,26,4,107.40,16.83,31.60,64.23,buy,1.51
+IN,ABB.NS,ABB INDIA LIMITED,Industrials,7633.00,1.10,8.23,34.70,53,0,90,101.96,,12.90,65.87,hold,-4.17
+US,DIS,Walt Disney Company (The),Communication Services,135.30,-0.71,28.36,34.70,50,30,9,23.86,9.13,15.50,66.84,buy,3.40
+IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3264.00,1.65,22.28,34.20,34,34,0,92.54,27.06,21.90,55.36,none,5.14
+US,MA,Mastercard Incorporated,Financial Services,682.01,-0.51,21.01,34.10,59,16,22,35.69,231.37,14.00,62.83,strong_buy,7.74
