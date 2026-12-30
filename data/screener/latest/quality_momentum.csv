@@ -1,28 +1,29 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,COP,ConocoPhillips,Energy,139.56,1.40,11.51,49.00,49,56,27,14.39,17.66,29.30,59.83,buy,10.57
-IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1395.50,0.04,15.34,44.00,40,58,14,14.56,13.88,21.10,49.62,strong_buy,15.29
-US,META,"Meta Platforms, Inc.",Communication Services,722.07,-0.97,-0.43,43.10,49,52,0,24.64,32.26,26.10,62.97,strong_buy,16.45
-US,CVX,Chevron Corporation,Energy,215.13,0.90,5.35,40.50,47,45,9,15.49,13.85,34.80,59.77,buy,12.27
-US,AVGO,Broadcom Inc.,Technology,397.98,-1.52,13.32,40.30,51,46,-4,42.75,46.92,96.70,64.61,strong_buy,26.15
+US,COP,ConocoPhillips,Energy,139.23,-0.24,9.58,46.10,49,56,9,14.35,17.66,29.30,59.06,buy,10.83
+IN,AXISBANK.NS,AXIS BANK LIMITED,Financial Services,1395.50,0.04,15.34,44.00,40,58,14,14.56,13.88,21.10,49.62,none,15.29
+US,META,"Meta Platforms, Inc.",Communication Services,703.41,-2.58,-3.10,42.00,47,52,0,24.00,32.26,26.10,56.40,strong_buy,19.54
+US,AVGO,Broadcom Inc.,Technology,394.46,-0.88,14.79,41.90,51,46,4,42.37,46.92,96.70,62.83,strong_buy,27.28
 IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8362.50,-0.45,15.93,39.90,49,34,34,38.46,24.89,20.30,59.07,buy,3.16
-IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1115.40,2.30,13.24,38.60,38,34,54,32.07,19.03,26.70,58.90,buy,6.57
-US,IBM,International Business Machines,Technology,284.51,0.97,29.36,37.60,64,28,-4,24.28,34.77,4.70,64.74,buy,-2.87
+IN,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,Financial Services,1115.40,2.30,13.24,38.60,38,34,54,32.07,19.03,26.70,58.90,buy,6.60
 IN,M&M.NS,MAHINDRA & MAHINDRA LTD,Consumer Cyclical,3402.90,-1.57,13.62,37.10,40,36,31,19.71,20.07,25.60,48.57,strong_buy,17.51
-IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1612.00,-1.83,23.81,35.10,33,50,-4,19.80,16.49,15.80,48.02,strong_buy,11.45
-US,V,Visa Inc.,Financial Services,446.89,-0.04,24.37,35.10,60,22,9,35.89,63.51,13.20,66.01,strong_buy,3.53
-US,MA,Mastercard Incorporated,Financial Services,683.18,0.17,23.88,34.10,59,16,22,35.75,231.37,14.00,63.32,strong_buy,7.55
-US,XOM,ExxonMobil Holdings Corporation,Energy,162.84,0.89,0.06,33.00,22,48,18,16.75,15.53,32.60,56.42,buy,12.62
-US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,273.99,-0.02,9.97,32.00,50,28,-4,22.15,27.42,12.10,63.41,strong_buy,19.42
-US,SPGI,S&P Global Inc.,Financial Services,471.05,0.10,19.41,30.60,52,14,22,28.14,17.88,6.80,57.81,strong_buy,13.17
-US,TXN,Texas Instruments Incorporated,Technology,292.01,-1.08,4.26,29.40,36,32,4,37.87,39.72,27.70,52.80,buy,16.97
-US,MSFT,Microsoft Corporation,Technology,461.84,-0.41,-9.96,28.60,11,54,0,24.10,34.22,18.80,47.49,strong_buy,37.56
-US,AMGN,Amgen Inc.,Healthcare,476.59,0.37,13.07,27.10,37,24,9,27.63,78.35,8.50,55.66,hold,-6.48
+US,IBM,International Business Machines,Technology,284.48,-0.01,26.09,36.90,64,28,-9,24.27,34.77,4.70,64.71,buy,-2.86
+US,V,Visa Inc.,Financial Services,444.54,-0.53,23.53,35.30,60,22,9,35.71,63.51,13.20,63.16,strong_buy,4.08
+IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1612.00,-1.83,23.81,35.10,33,50,-4,19.80,16.49,15.80,48.02,none,11.45
+US,MA,Mastercard Incorporated,Financial Services,678.54,-0.68,23.37,35.00,59,16,27,35.51,231.37,14.00,59.96,strong_buy,8.29
+US,MCD,McDonald's Corporation,Consumer Cyclical,289.29,-0.29,24.78,32.70,69,10,4,22.89,,1.10,63.59,buy,3.25
+US,AMZN,"Amazon.com, Inc.",Consumer Cyclical,271.71,-0.83,9.46,31.70,48,28,0,21.96,27.42,12.10,60.24,strong_buy,20.42
+US,CVX,Chevron Corporation,Energy,213.79,-0.62,3.23,31.40,23,45,14,15.39,13.85,34.80,57.55,buy,12.97
+US,XOM,ExxonMobil Holdings Corporation,Energy,162.13,-0.44,-1.03,30.70,16,48,18,16.68,15.53,32.60,54.92,buy,13.11
+US,SPGI,S&P Global Inc.,Financial Services,469.14,-0.41,20.86,30.40,50,14,27,28.03,17.88,6.80,56.04,strong_buy,13.63
+US,MSFT,Microsoft Corporation,Technology,460.25,-0.34,-10.25,27.90,11,54,-4,24.02,34.22,18.80,46.70,strong_buy,38.04
 IN,TECHM.NS,TECH MAHINDRA LIMITED,Technology,906.35,0.12,17.54,26.90,16,38,22,29.13,19.19,15.60,46.12,buy,0.95
-US,PG,Procter & Gamble Company (The),Consumer Defensive,175.31,-0.02,20.67,26.80,46,10,27,26.40,29.61,4.00,58.89,buy,3.52
 IN,LT.NS,LARSEN & TOUBRO LTD.,Industrials,4187.50,0.01,11.18,26.40,37,20,18,32.26,17.88,16.90,50.96,strong_buy,8.73
+US,AMGN,Amgen Inc.,Healthcare,474.68,-0.40,16.55,25.90,33,24,14,27.52,78.35,8.50,54.01,hold,-6.10
+US,PG,Procter & Gamble Company (The),Consumer Defensive,174.16,-0.66,20.99,21.80,35,10,22,26.23,29.61,4.00,54.67,buy,4.20
 IN,COALINDIA.NS,COAL INDIA LTD,Energy,385.00,0.73,-8.88,21.50,-28,71,6,7.11,28.33,64.20,45.24,buy,18.04
-US,MCD,McDonald's Corporation,Consumer Cyclical,290.14,0.81,25.63,21.20,38,10,9,22.95,,1.10,65.39,buy,2.95
-US,UNP,Union Pacific Corporation,Industrials,293.47,0.19,7.84,20.00,14,30,4,22.89,38.75,15.30,54.53,buy,13.38
-US,NFLX,"Netflix, Inc.",Communication Services,63.03,-2.43,-9.41,17.40,-4,38,14,18.22,53.46,11.80,53.62,buy,32.07
+US,ACN,Accenture plc,Technology,231.88,0.51,9.22,20.00,29,14,14,16.47,26.72,3.70,50.24,buy,5.56
+US,TXN,Texas Instruments Incorporated,Technology,287.49,-1.55,2.20,19.80,10,32,9,37.29,39.72,27.70,50.44,buy,18.80
+US,UNP,Union Pacific Corporation,Industrials,291.92,-0.53,7.16,18.80,13,30,0,22.77,38.75,15.30,52.33,buy,13.99
 IN,WIPRO.NS,WIPRO LTD,Technology,187.94,2.60,16.33,17.30,16,27,-9,14.76,15.94,9.10,47.20,hold,-6.42
+US,LLY,Eli Lilly and Company,Healthcare,1344.64,-0.43,16.94,16.50,6,28,9,43.64,86.02,38.60,46.84,buy,13.89
 IN,BAJAJFINSV.NS,BAJAJ FINSERV LTD.,Financial Services,1819.70,0.32,3.86,15.30,-1,26,27,28.58,15.22,17.20,46.69,none,21.83

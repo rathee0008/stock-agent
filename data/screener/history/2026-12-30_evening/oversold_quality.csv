@@ -1,0 +1,6 @@
+Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
+IN,SHRIRAMFIN.NS,SHRIRAM FINANCE LIMITED,Financial Services,818.00,-4.06,-16.21,14.40,-40,56,35,13.63,14.75,37.90,27.14,strong_buy,37.79
+IN,HINDALCO.NS,HINDALCO  INDUSTRIES  LTD,Basic Materials,875.05,-2.96,-8.46,7.50,-49,50,31,10.15,13.03,38.80,34.34,buy,26.90
+IN,POLYCAB.NS,POLYCAB INDIA LIMITED,Industrials,6749.50,-5.10,-17.60,6.30,-48,42,45,32.58,26.77,52.80,25.15,strong_buy,45.06
+US,CRM,"Salesforce, Inc.",Technology,154.05,-1.43,-34.91,-0.00,-34,30,0,13.73,19.03,13.40,25.48,buy,56.18
+IN,VEDL.NS,VEDANTA LIMITED,Basic Materials,217.39,-2.52,-16.07,-4.50,-69,41,30,7.48,48.20,-34.20,30.14,buy,39.02

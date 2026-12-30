@@ -1,16 +1,18 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-US,DIS,Walt Disney Company (The),Communication Services,135.50,0.15,29.17,42.40,67,30,14,24.07,9.13,15.50,67.16,buy,3.24
+US,SHOP,Shopify Inc.,Technology,175.92,-0.77,17.99,41.00,63,26,27,107.92,16.83,31.60,63.96,buy,1.14
 IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8362.50,-0.45,15.93,39.90,49,34,34,38.46,24.89,20.30,59.07,buy,3.16
-US,SHOP,Shopify Inc.,Technology,177.28,1.26,19.54,39.80,64,26,18,108.76,16.83,31.60,65.69,buy,0.25
-US,IBM,International Business Machines,Technology,284.51,0.97,29.36,37.60,64,28,-4,24.28,34.77,4.70,64.74,buy,-2.87
-IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,13290.00,0.28,39.16,35.10,37,32,39,102.51,20.13,35.40,74.06,buy,-14.63
-US,V,Visa Inc.,Financial Services,446.89,-0.04,24.37,35.10,60,22,9,35.89,63.51,13.20,66.01,strong_buy,3.53
+US,IBM,International Business Machines,Technology,284.48,-0.01,26.09,36.90,64,28,-9,24.27,34.77,4.70,64.71,buy,-2.86
+US,V,Visa Inc.,Financial Services,444.54,-0.53,23.53,35.30,60,22,9,35.71,63.51,13.20,63.16,strong_buy,4.08
+IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,13290.00,0.28,39.16,35.10,37,32,39,102.51,20.13,35.40,74.06,none,-14.63
+US,MA,Mastercard Incorporated,Financial Services,678.54,-0.68,23.37,35.00,59,16,27,35.51,231.37,14.00,59.96,strong_buy,8.29
 IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3309.50,1.39,26.03,34.70,36,34,0,93.09,27.06,21.90,59.37,none,3.70
 IN,SUNPHARMA.NS,SUN PHARMACEUTICAL IND L,Healthcare,2206.20,1.79,20.03,34.60,66,12,18,48.28,13.10,11.90,75.65,buy,-3.95
-US,MA,Mastercard Incorporated,Financial Services,683.18,0.17,23.88,34.10,59,16,22,35.75,231.37,14.00,63.32,strong_buy,7.55
-US,CSCO,"Cisco Systems, Inc.",Technology,134.95,2.08,25.38,32.20,49,22,18,35.89,30.38,24.40,76.22,buy,-4.38
-US,SPGI,S&P Global Inc.,Financial Services,471.05,0.10,19.41,30.60,52,14,22,28.14,17.88,6.80,57.81,strong_buy,13.17
-US,BRK-B,Berkshire Hathaway Inc. New,Financial Services,590.88,0.29,18.66,30.60,57,14,9,16.54,10.57,11.20,66.08,none,-4.44
-US,PG,Procter & Gamble Company (The),Consumer Defensive,175.31,-0.02,20.67,26.80,46,10,27,26.40,29.61,4.00,58.89,buy,3.52
+US,DIS,Walt Disney Company (The),Communication Services,134.78,-0.53,33.01,33.20,43,30,18,23.94,9.13,15.50,64.69,buy,3.80
+US,MCD,McDonald's Corporation,Consumer Cyclical,289.29,-0.29,24.78,32.70,69,10,4,22.89,,1.10,63.59,buy,3.25
+US,CSCO,"Cisco Systems, Inc.",Technology,137.83,2.13,26.73,31.90,50,22,14,36.67,30.38,24.40,78.26,none,-6.38
+US,SPGI,S&P Global Inc.,Financial Services,469.14,-0.41,20.86,30.40,50,14,27,28.03,17.88,6.80,56.04,strong_buy,13.63
+US,BRK-B,Berkshire Hathaway Inc. New,Financial Services,591.80,0.16,18.24,28.90,58,14,-4,16.56,10.57,11.20,66.68,none,-4.58
+US,AMGN,Amgen Inc.,Healthcare,474.68,-0.40,16.55,25.90,33,24,14,27.52,78.35,8.50,54.01,hold,-6.10
+US,PANW,"Palo Alto Networks, Inc.",Technology,527.17,3.83,33.04,22.00,50,-3,22,924.54,2.44,39.20,76.77,buy,-17.13
 IN,ETERNAL.NS,ETERNAL LIMITED,Consumer Cyclical,413.50,0.28,24.94,21.90,50,3,4,780.19,1.59,77.60,66.07,buy,-4.09
-US,MCD,McDonald's Corporation,Consumer Cyclical,290.14,0.81,25.63,21.20,38,10,9,22.95,,1.10,65.39,buy,2.95
+US,PG,Procter & Gamble Company (The),Consumer Defensive,174.16,-0.66,20.99,21.80,35,10,22,26.23,29.61,4.00,54.67,buy,4.20
