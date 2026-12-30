@@ -1,18 +1,16 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,ICICIBANK.NS,ICICI BANK LTD.,Financial Services,1642.10,-0.24,23.76,39.20,42,50,0,20.17,16.49,15.80,55.01,strong_buy,9.40
-US,SHOP,Shopify Inc.,Technology,175.53,0.26,18.36,37.30,57,26,18,107.69,16.83,31.60,64.55,buy,1.25
-US,IBM,International Business Machines,Technology,283.77,0.70,29.03,36.90,64,28,-9,24.20,34.77,4.70,64.29,buy,-2.61
-US,DIS,Walt Disney Company (The),Communication Services,135.12,-0.13,28.81,36.50,49,30,22,23.83,9.13,15.50,66.24,buy,3.53
-IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,13253.00,2.31,37.77,35.90,39,32,39,104.58,20.13,35.40,73.56,buy,-14.39
-IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3264.00,1.65,22.28,34.20,34,34,0,91.81,27.06,21.90,55.36,none,5.14
-US,V,Visa Inc.,Financial Services,446.43,-0.14,24.24,33.80,60,22,0,35.86,63.51,13.20,65.47,strong_buy,3.63
-US,MA,Mastercard Incorporated,Financial Services,683.32,0.19,23.91,33.50,59,16,18,35.76,231.37,14.00,63.37,strong_buy,7.53
-IN,KOTAKBANK.NS,KOTAK MAHINDRA BANK LTD,Financial Services,516.00,-0.15,27.72,32.40,42,30,14,23.91,11.83,20.70,55.94,strong_buy,-0.87
-IN,SUNPHARMA.NS,SUN PHARMACEUTICAL IND L,Healthcare,2167.50,0.86,17.02,31.20,58,12,18,47.43,13.10,11.90,72.76,buy,-2.24
-IN,HDFCBANK.NS,HDFC BANK LTD,Financial Services,850.75,-0.79,15.65,30.30,34,36,4,18.60,11.00,80.80,51.00,strong_buy,14.36
-US,SPGI,S&P Global Inc.,Financial Services,469.89,-0.15,19.12,29.90,52,14,18,28.07,17.88,6.80,56.89,strong_buy,13.45
-US,BRK-B,Berkshire Hathaway Inc. New,Financial Services,589.19,0.00,18.32,29.80,57,14,4,16.49,10.57,11.20,65.01,none,-4.16
-US,CSCO,"Cisco Systems, Inc.",Technology,134.97,2.10,25.40,29.50,49,22,0,35.90,30.38,24.40,76.23,buy,-4.39
-US,PG,Procter & Gamble Company (The),Consumer Defensive,174.74,-0.35,20.28,24.30,39,10,27,26.32,29.61,4.00,56.87,buy,3.86
-IN,ETERNAL.NS,ETERNAL LIMITED,Consumer Cyclical,412.35,0.05,23.09,22.50,51,3,4,778.02,1.59,77.60,65.48,buy,-3.82
-US,MCD,McDonald's Corporation,Consumer Cyclical,288.70,0.31,25.01,20.30,38,10,4,22.84,,1.10,63.78,buy,3.47
+US,DIS,Walt Disney Company (The),Communication Services,135.50,0.15,29.17,42.40,67,30,14,24.07,9.13,15.50,67.16,buy,3.24
+IN,EICHERMOT.NS,EICHER MOTORS LTD,Consumer Cyclical,8362.50,-0.45,15.93,39.90,49,34,34,38.46,24.89,20.30,59.07,buy,3.16
+US,SHOP,Shopify Inc.,Technology,177.28,1.26,19.54,39.80,64,26,18,108.76,16.83,31.60,65.69,buy,0.25
+US,IBM,International Business Machines,Technology,284.51,0.97,29.36,37.60,64,28,-4,24.28,34.77,4.70,64.74,buy,-2.87
+IN,DIVISLAB.NS,DIVI S LABORATORIES LTD,Healthcare,13290.00,0.28,39.16,35.10,37,32,39,102.51,20.13,35.40,74.06,buy,-14.63
+US,V,Visa Inc.,Financial Services,446.89,-0.04,24.37,35.10,60,22,9,35.89,63.51,13.20,66.01,strong_buy,3.53
+IN,TRENT.NS,TRENT LTD,Consumer Cyclical,3309.50,1.39,26.03,34.70,36,34,0,93.09,27.06,21.90,59.37,none,3.70
+IN,SUNPHARMA.NS,SUN PHARMACEUTICAL IND L,Healthcare,2206.20,1.79,20.03,34.60,66,12,18,48.28,13.10,11.90,75.65,buy,-3.95
+US,MA,Mastercard Incorporated,Financial Services,683.18,0.17,23.88,34.10,59,16,22,35.75,231.37,14.00,63.32,strong_buy,7.55
+US,CSCO,"Cisco Systems, Inc.",Technology,134.95,2.08,25.38,32.20,49,22,18,35.89,30.38,24.40,76.22,buy,-4.38
+US,SPGI,S&P Global Inc.,Financial Services,471.05,0.10,19.41,30.60,52,14,22,28.14,17.88,6.80,57.81,strong_buy,13.17
+US,BRK-B,Berkshire Hathaway Inc. New,Financial Services,590.88,0.29,18.66,30.60,57,14,9,16.54,10.57,11.20,66.08,none,-4.44
+US,PG,Procter & Gamble Company (The),Consumer Defensive,175.31,-0.02,20.67,26.80,46,10,27,26.40,29.61,4.00,58.89,buy,3.52
+IN,ETERNAL.NS,ETERNAL LIMITED,Consumer Cyclical,413.50,0.28,24.94,21.90,50,3,4,780.19,1.59,77.60,66.07,buy,-4.09
+US,MCD,McDonald's Corporation,Consumer Cyclical,290.14,0.81,25.63,21.20,38,10,9,22.95,,1.10,65.39,buy,2.95
