@@ -1,18 +1,18 @@
-# Screener results — 2026-12-31 evening (IST)
+# Screener results — 2027-01-01 morning (IST)
 
-Universe scored: 118 stocks. Not investment advice.
+Universe scored: 117 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 34 | COP, BAJFINANCE.NS, AXISBANK.NS, AVGO, CVX |
-| Quality compounders | 32 | BAJFINANCE.NS, AVGO, META, M&M.NS, EICHERMOT.NS |
-| GARP (growth at fair price) | 16 | COP, BAJFINANCE.NS, M&M.NS, BAJAJ-AUTO.NS, ICICIBANK.NS |
-| Deep value | 22 | COP, AXISBANK.NS, SBIN.NS, COALINDIA.NS, NVDA |
-| Cheap and profitable | 24 | COP, TCS.NS, XOM, VZ, HEROMOTOCO.NS |
-| Momentum breakout | 18 | INDUSINDBK.NS, COP, PLTR, BAJFINANCE.NS, TRENT.NS |
-| Strong technicals | 28 | INDUSINDBK.NS, COP, PLTR, BAJFINANCE.NS, AXISBANK.NS |
-| Oversold quality | 3 | SHRIRAMFIN.NS, ADBE, CRM |
-| Relative strength leaders | 20 | AXISBANK.NS, TRENT.NS, M&M.NS, DIVISLAB.NS, EICHERMOT.NS |
-| Growth acceleration | 27 | INDUSINDBK.NS, COP, PLTR, BAJFINANCE.NS, AXISBANK.NS |
-| Analyst upside | 32 | AVGO, META, AMZN, MSFT, BEL.NS |
-| Large-cap safety | 57 | COP, BAJFINANCE.NS, AXISBANK.NS, CVX, META |
+| Quality momentum | 34 | CVX, COP, META, BAJFINANCE.NS, AVGO |
+| Quality compounders | 34 | META, BAJFINANCE.NS, EICHERMOT.NS, ANET, AVGO |
+| GARP (growth at fair price) | 14 | COP, BAJFINANCE.NS, M&M.NS, ICICIBANK.NS, TECHM.NS |
+| Deep value | 23 | COP, AXISBANK.NS, T, SBIN.NS, COALINDIA.NS |
+| Cheap and profitable | 22 | COP, XOM, VZ, HEROMOTOCO.NS, TCS.NS |
+| Momentum breakout | 16 | PLTR, COP, INDUSINDBK.NS, BAJFINANCE.NS, EICHERMOT.NS |
+| Strong technicals | 23 | PLTR, CVX, COP, META, INDUSINDBK.NS |
+| Oversold quality | 3 | SHRIRAMFIN.NS, INFY.NS, CRM |
+| Relative strength leaders | 20 | EICHERMOT.NS, AXISBANK.NS, TRENT.NS, DIVISLAB.NS, M&M.NS |
+| Growth acceleration | 24 | PLTR, CVX, COP, INDUSINDBK.NS, BAJFINANCE.NS |
+| Analyst upside | 30 | AVGO, AMZN, MSFT, BLK, BEL.NS |
+| Large-cap safety | 56 | CVX, COP, META, BAJFINANCE.NS, AXISBANK.NS |

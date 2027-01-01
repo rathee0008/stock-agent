@@ -1,4 +1,4 @@
 Market,Symbol,Name,Sector,Price,Day %,3M %,Score,Technical,Fundamental,News,P/E,ROE %,Rev growth %,RSI,Analyst,Upside %
-IN,SHRIRAMFIN.NS,SHRIRAM FINANCE LIMITED,Financial Services,841.80,2.91,-13.35,9.50,-52,56,35,14.03,14.75,37.90,36.28,strong_buy,33.89
-US,ADBE,Adobe Inc.,Technology,200.70,-0.54,-15.56,1.00,-45,42,0,10.99,61.33,10.80,36.84,hold,15.79
-US,CRM,"Salesforce, Inc.",Technology,151.34,-1.05,-35.52,-2.60,-47,30,18,13.49,19.03,13.40,23.78,buy,58.98
+IN,SHRIRAMFIN.NS,SHRIRAM FINANCE LIMITED,Financial Services,845.00,0.38,-14.01,9.60,-52,56,35,14.08,14.75,37.90,37.42,strong_buy,33.21
+IN,INFY.NS,INFOSYS LIMITED,Technology,1074.00,-1.14,8.04,5.50,-24,34,0,14.30,29.95,1.40,37.09,buy,10.89
+US,CRM,"Salesforce, Inc.",Technology,152.53,-0.27,-35.01,-3.20,-47,30,14,13.59,19.03,13.40,24.52,buy,57.73
