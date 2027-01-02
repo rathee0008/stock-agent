@@ -1,18 +1,18 @@
-# Screener results — 2027-01-02 evening (IST)
+# Screener results — 2027-01-02 morning (IST)
 
 Universe scored: 118 stocks. Not investment advice.
 
 | Preset | Matches | Top 5 by score |
 |---|---|---|
-| Quality momentum | 36 | CVX, COP, BAJFINANCE.NS, AXISBANK.NS, META |
-| Quality compounders | 34 | BAJFINANCE.NS, ANET, META, M&M.NS, AVGO |
-| GARP (growth at fair price) | 15 | COP, BAJFINANCE.NS, M&M.NS, BAJAJ-AUTO.NS, ICICIBANK.NS |
-| Deep value | 22 | COP, AXISBANK.NS, SBIN.NS, T, COALINDIA.NS |
-| Cheap and profitable | 22 | COP, XOM, TCS.NS, VZ, HEROMOTOCO.NS |
-| Momentum breakout | 16 | INDUSINDBK.NS, PLTR, COP, BAJFINANCE.NS, TRENT.NS |
-| Strong technicals | 26 | INDUSINDBK.NS, CVX, PLTR, COP, BAJFINANCE.NS |
-| Oversold quality | 2 | SHRIRAMFIN.NS, CRM |
-| Relative strength leaders | 20 | AXISBANK.NS, TRENT.NS, M&M.NS, DIVISLAB.NS, EICHERMOT.NS |
-| Growth acceleration | 27 | INDUSINDBK.NS, CVX, PLTR, COP, BAJFINANCE.NS |
-| Analyst upside | 30 | AVGO, AMZN, MSFT, BEL.NS, BLK |
-| Large-cap safety | 56 | CVX, COP, BAJFINANCE.NS, AXISBANK.NS, META |
+| Quality momentum | 34 | CVX, COP, META, BAJFINANCE.NS, AXISBANK.NS |
+| Quality compounders | 33 | EICHERMOT.NS, BAJFINANCE.NS, META, AVGO, M&M.NS |
+| GARP (growth at fair price) | 15 | COP, BAJFINANCE.NS, M&M.NS, ICICIBANK.NS, TECHM.NS |
+| Deep value | 23 | COP, AXISBANK.NS, T, SBIN.NS, COALINDIA.NS |
+| Cheap and profitable | 23 | COP, XOM, HEROMOTOCO.NS, VZ, TCS.NS |
+| Momentum breakout | 16 | PLTR, COP, EICHERMOT.NS, BAJFINANCE.NS, AXISBANK.NS |
+| Strong technicals | 23 | PLTR, CVX, COP, EICHERMOT.NS, META |
+| Oversold quality | 3 | SHRIRAMFIN.NS, INFY.NS, CRM |
+| Relative strength leaders | 20 | EICHERMOT.NS, AXISBANK.NS, DIVISLAB.NS, M&M.NS, TRENT.NS |
+| Growth acceleration | 25 | PLTR, CVX, COP, EICHERMOT.NS, BAJFINANCE.NS |
+| Analyst upside | 29 | AVGO, AMZN, MSFT, BLK, BEL.NS |
+| Large-cap safety | 55 | CVX, COP, BAJFINANCE.NS, META, AXISBANK.NS |
